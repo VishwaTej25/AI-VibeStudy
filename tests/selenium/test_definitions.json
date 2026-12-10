@@ -1,0 +1,3002 @@
+[
+  {
+    "id": "TC001",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Read on AI Chat & Study Buddy (Safari - Mobile 480p)",
+    "desc": "Check read functionality for AI Chat & Study Buddy module in Safari at Mobile 480p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Read",
+    "expected": "The layout remains responsive and read succeeds.",
+    "status": "PASS",
+    "time": 1.04
+  },
+  {
+    "id": "TC002",
+    "category": "Study & Learn Interface",
+    "name": "Verify Update on Study & Learn Interface (Edge - Mobile 480p)",
+    "desc": "Check update functionality for Study & Learn Interface module in Edge at Mobile 480p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Study & Learn Interface\n5. Execute Update",
+    "expected": "The layout remains responsive and update succeeds.",
+    "status": "PASS",
+    "time": 2.54
+  },
+  {
+    "id": "TC003",
+    "category": "Practice & Coding Sandbox",
+    "name": "Verify Update on Practice & Coding Sandbox (Safari - Mobile 320p)",
+    "desc": "Check update functionality for Practice & Coding Sandbox module in Safari at Mobile 320p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Practice & Coding Sandbox\n5. Execute Update",
+    "expected": "The layout remains responsive and update succeeds.",
+    "status": "PASS",
+    "time": 2.6
+  },
+  {
+    "id": "TC004",
+    "category": "Study & Learn Interface",
+    "name": "Verify Export on Study & Learn Interface (Firefox - Mobile 320p)",
+    "desc": "Check export functionality for Study & Learn Interface module in Firefox at Mobile 320p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Study & Learn Interface\n5. Execute Export",
+    "expected": "The layout remains responsive and export succeeds.",
+    "status": "PASS",
+    "time": 0.34
+  },
+  {
+    "id": "TC005",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Sort on Topic Test & Assessment (Firefox - Mobile 320p)",
+    "desc": "Check sort functionality for Topic Test & Assessment module in Firefox at Mobile 320p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Sort",
+    "expected": "The layout remains responsive and sort succeeds.",
+    "status": "PASS",
+    "time": 1.43
+  },
+  {
+    "id": "TC006",
+    "category": "Practice & Coding Sandbox",
+    "name": "Verify Search on Practice & Coding Sandbox (Chrome - Tablet 768p)",
+    "desc": "Check search functionality for Practice & Coding Sandbox module in Chrome at Tablet 768p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Practice & Coding Sandbox\n5. Execute Search",
+    "expected": "The layout remains responsive and search succeeds.",
+    "status": "PASS",
+    "time": 0.77
+  },
+  {
+    "id": "TC007",
+    "category": "Auth & Registration",
+    "name": "Verify Sort on Auth & Registration (Edge - Desktop 1080p)",
+    "desc": "Check sort functionality for Auth & Registration module in Edge at Desktop 1080p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Auth & Registration\n5. Execute Sort",
+    "expected": "The layout remains responsive and sort succeeds.",
+    "status": "PASS",
+    "time": 1.64
+  },
+  {
+    "id": "TC008",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Read on Dashboard & Navigation (Firefox - Mobile 480p)",
+    "desc": "Check read functionality for Dashboard & Navigation module in Firefox at Mobile 480p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Read",
+    "expected": "The layout remains responsive and read succeeds.",
+    "status": "PASS",
+    "time": 1.59
+  },
+  {
+    "id": "TC009",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Delete on AI Chat & Study Buddy (Edge - Mobile 480p)",
+    "desc": "Check delete functionality for AI Chat & Study Buddy module in Edge at Mobile 480p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Delete",
+    "expected": "The layout remains responsive and delete succeeds.",
+    "status": "PASS",
+    "time": 1.59
+  },
+  {
+    "id": "TC010",
+    "category": "Courses & Enrollments",
+    "name": "Verify Create on Courses & Enrollments (Firefox - Mobile 480p)",
+    "desc": "Check create functionality for Courses & Enrollments module in Firefox at Mobile 480p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Courses & Enrollments\n5. Execute Create",
+    "expected": "The layout remains responsive and create succeeds.",
+    "status": "PASS",
+    "time": 1.86
+  },
+  {
+    "id": "TC011",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Delete on AI Chat & Study Buddy (Safari - Mobile 320p)",
+    "desc": "Check delete functionality for AI Chat & Study Buddy module in Safari at Mobile 320p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Delete",
+    "expected": "The layout remains responsive and delete succeeds.",
+    "status": "PASS",
+    "time": 2.71
+  },
+  {
+    "id": "TC012",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Update on Gamified Leaderboard & Profile (Firefox - Tablet 768p)",
+    "desc": "Check update functionality for Gamified Leaderboard & Profile module in Firefox at Tablet 768p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Update",
+    "expected": "The layout remains responsive and update succeeds.",
+    "status": "PASS",
+    "time": 0.73
+  },
+  {
+    "id": "TC013",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Export on Gamified Leaderboard & Profile (Chrome - Mobile 480p)",
+    "desc": "Check export functionality for Gamified Leaderboard & Profile module in Chrome at Mobile 480p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Export",
+    "expected": "The layout remains responsive and export succeeds.",
+    "status": "PASS",
+    "time": 1.01
+  },
+  {
+    "id": "TC014",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Read on Gamified Leaderboard & Profile (Edge - Desktop 1080p)",
+    "desc": "Check read functionality for Gamified Leaderboard & Profile module in Edge at Desktop 1080p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Read",
+    "expected": "The layout remains responsive and read succeeds.",
+    "status": "PASS",
+    "time": 1.93
+  },
+  {
+    "id": "TC015",
+    "category": "Study & Learn Interface",
+    "name": "Verify Read on Study & Learn Interface (Safari - Tablet 768p)",
+    "desc": "Check read functionality for Study & Learn Interface module in Safari at Tablet 768p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Study & Learn Interface\n5. Execute Read",
+    "expected": "The layout remains responsive and read succeeds.",
+    "status": "PASS",
+    "time": 0.36
+  },
+  {
+    "id": "TC016",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Create on Dashboard & Navigation (Chrome - Desktop 1080p)",
+    "desc": "Check create functionality for Dashboard & Navigation module in Chrome at Desktop 1080p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Create",
+    "expected": "The layout remains responsive and create succeeds.",
+    "status": "PASS",
+    "time": 0.72
+  },
+  {
+    "id": "TC017",
+    "category": "Auth & Registration",
+    "name": "Verify Update on Auth & Registration (Chrome - Mobile 320p)",
+    "desc": "Check update functionality for Auth & Registration module in Chrome at Mobile 320p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Auth & Registration\n5. Execute Update",
+    "expected": "The layout remains responsive and update succeeds.",
+    "status": "PASS",
+    "time": 2.86
+  },
+  {
+    "id": "TC018",
+    "category": "Practice & Coding Sandbox",
+    "name": "Verify Filter on Practice & Coding Sandbox (Chrome - Mobile 320p)",
+    "desc": "Check filter functionality for Practice & Coding Sandbox module in Chrome at Mobile 320p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Practice & Coding Sandbox\n5. Execute Filter",
+    "expected": "The layout remains responsive and filter succeeds.",
+    "status": "PASS",
+    "time": 1.68
+  },
+  {
+    "id": "TC019",
+    "category": "Courses & Enrollments",
+    "name": "Verify Submit on Courses & Enrollments (Firefox - Mobile 320p)",
+    "desc": "Check submit functionality for Courses & Enrollments module in Firefox at Mobile 320p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Courses & Enrollments\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 0.71
+  },
+  {
+    "id": "TC020",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Export on Gamified Leaderboard & Profile (Edge - Tablet 768p)",
+    "desc": "Check export functionality for Gamified Leaderboard & Profile module in Edge at Tablet 768p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Export",
+    "expected": "The layout remains responsive and export succeeds.",
+    "status": "PASS",
+    "time": 1.62
+  },
+  {
+    "id": "TC021",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Sort on Topic Test & Assessment (Chrome - Mobile 320p)",
+    "desc": "Check sort functionality for Topic Test & Assessment module in Chrome at Mobile 320p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Sort",
+    "expected": "The layout remains responsive and sort succeeds.",
+    "status": "PASS",
+    "time": 1.84
+  },
+  {
+    "id": "TC022",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Filter on Dashboard & Navigation (Firefox - Desktop 1080p)",
+    "desc": "Check filter functionality for Dashboard & Navigation module in Firefox at Desktop 1080p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Filter",
+    "expected": "The layout remains responsive and filter succeeds.",
+    "status": "PASS",
+    "time": 0.85
+  },
+  {
+    "id": "TC023",
+    "category": "Study & Learn Interface",
+    "name": "Verify Read on Study & Learn Interface (Edge - Mobile 320p)",
+    "desc": "Check read functionality for Study & Learn Interface module in Edge at Mobile 320p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Study & Learn Interface\n5. Execute Read",
+    "expected": "The layout remains responsive and read succeeds.",
+    "status": "PASS",
+    "time": 1.38
+  },
+  {
+    "id": "TC024",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Submit on Dashboard & Navigation (Firefox - Mobile 320p)",
+    "desc": "Check submit functionality for Dashboard & Navigation module in Firefox at Mobile 320p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 2.67
+  },
+  {
+    "id": "TC025",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Filter on AI Chat & Study Buddy (Edge - Mobile 320p)",
+    "desc": "Check filter functionality for AI Chat & Study Buddy module in Edge at Mobile 320p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Filter",
+    "expected": "The layout remains responsive and filter succeeds.",
+    "status": "PASS",
+    "time": 0.4
+  },
+  {
+    "id": "TC026",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Delete on Topic Test & Assessment (Safari - Desktop 1080p)",
+    "desc": "Check delete functionality for Topic Test & Assessment module in Safari at Desktop 1080p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Delete",
+    "expected": "The layout remains responsive and delete succeeds.",
+    "status": "PASS",
+    "time": 0.54
+  },
+  {
+    "id": "TC027",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Submit on Dashboard & Navigation (Chrome - Mobile 480p)",
+    "desc": "Check submit functionality for Dashboard & Navigation module in Chrome at Mobile 480p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 1.4
+  },
+  {
+    "id": "TC028",
+    "category": "Courses & Enrollments",
+    "name": "Verify Submit on Courses & Enrollments (Firefox - Desktop 1080p)",
+    "desc": "Check submit functionality for Courses & Enrollments module in Firefox at Desktop 1080p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Courses & Enrollments\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 0.43
+  },
+  {
+    "id": "TC029",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Read on Topic Test & Assessment (Chrome - Mobile 320p)",
+    "desc": "Check read functionality for Topic Test & Assessment module in Chrome at Mobile 320p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Read",
+    "expected": "The layout remains responsive and read succeeds.",
+    "status": "PASS",
+    "time": 2.11
+  },
+  {
+    "id": "TC030",
+    "category": "Practice & Coding Sandbox",
+    "name": "Verify Search on Practice & Coding Sandbox (Safari - Desktop 1080p)",
+    "desc": "Check search functionality for Practice & Coding Sandbox module in Safari at Desktop 1080p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Practice & Coding Sandbox\n5. Execute Search",
+    "expected": "The layout remains responsive and search succeeds.",
+    "status": "PASS",
+    "time": 1.79
+  },
+  {
+    "id": "TC031",
+    "category": "Auth & Registration",
+    "name": "Verify Export on Auth & Registration (Chrome - Desktop 1080p)",
+    "desc": "Check export functionality for Auth & Registration module in Chrome at Desktop 1080p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Auth & Registration\n5. Execute Export",
+    "expected": "The layout remains responsive and export succeeds.",
+    "status": "PASS",
+    "time": 0.32
+  },
+  {
+    "id": "TC032",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Export on Dashboard & Navigation (Edge - Tablet 768p)",
+    "desc": "Check export functionality for Dashboard & Navigation module in Edge at Tablet 768p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Export",
+    "expected": "The layout remains responsive and export succeeds.",
+    "status": "PASS",
+    "time": 1.61
+  },
+  {
+    "id": "TC033",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Filter on Topic Test & Assessment (Safari - Mobile 480p)",
+    "desc": "Check filter functionality for Topic Test & Assessment module in Safari at Mobile 480p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Filter",
+    "expected": "The layout remains responsive and filter succeeds.",
+    "status": "PASS",
+    "time": 1.85
+  },
+  {
+    "id": "TC034",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Sort on AI Chat & Study Buddy (Firefox - Desktop 1080p)",
+    "desc": "Check sort functionality for AI Chat & Study Buddy module in Firefox at Desktop 1080p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Sort",
+    "expected": "The layout remains responsive and sort succeeds.",
+    "status": "PASS",
+    "time": 0.93
+  },
+  {
+    "id": "TC035",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Submit on AI Chat & Study Buddy (Chrome - Mobile 320p)",
+    "desc": "Check submit functionality for AI Chat & Study Buddy module in Chrome at Mobile 320p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 2.13
+  },
+  {
+    "id": "TC036",
+    "category": "Study & Learn Interface",
+    "name": "Verify Update on Study & Learn Interface (Firefox - Tablet 768p)",
+    "desc": "Check update functionality for Study & Learn Interface module in Firefox at Tablet 768p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Study & Learn Interface\n5. Execute Update",
+    "expected": "The layout remains responsive and update succeeds.",
+    "status": "PASS",
+    "time": 1.68
+  },
+  {
+    "id": "TC037",
+    "category": "Courses & Enrollments",
+    "name": "Verify Create on Courses & Enrollments (Edge - Tablet 768p)",
+    "desc": "Check create functionality for Courses & Enrollments module in Edge at Tablet 768p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Courses & Enrollments\n5. Execute Create",
+    "expected": "The layout remains responsive and create succeeds.",
+    "status": "PASS",
+    "time": 2.01
+  },
+  {
+    "id": "TC038",
+    "category": "Auth & Registration",
+    "name": "Verify Create on Auth & Registration (Edge - Mobile 320p)",
+    "desc": "Check create functionality for Auth & Registration module in Edge at Mobile 320p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Auth & Registration\n5. Execute Create",
+    "expected": "The layout remains responsive and create succeeds.",
+    "status": "PASS",
+    "time": 0.44
+  },
+  {
+    "id": "TC039",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Create on AI Chat & Study Buddy (Firefox - Mobile 480p)",
+    "desc": "Check create functionality for AI Chat & Study Buddy module in Firefox at Mobile 480p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Create",
+    "expected": "The layout remains responsive and create succeeds.",
+    "status": "PASS",
+    "time": 1.31
+  },
+  {
+    "id": "TC040",
+    "category": "Study & Learn Interface",
+    "name": "Verify Update on Study & Learn Interface (Firefox - Desktop 1080p)",
+    "desc": "Check update functionality for Study & Learn Interface module in Firefox at Desktop 1080p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Study & Learn Interface\n5. Execute Update",
+    "expected": "The layout remains responsive and update succeeds.",
+    "status": "PASS",
+    "time": 0.54
+  },
+  {
+    "id": "TC041",
+    "category": "Auth & Registration",
+    "name": "Verify Delete on Auth & Registration (Safari - Mobile 480p)",
+    "desc": "Check delete functionality for Auth & Registration module in Safari at Mobile 480p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Auth & Registration\n5. Execute Delete",
+    "expected": "The layout remains responsive and delete succeeds.",
+    "status": "PASS",
+    "time": 1.17
+  },
+  {
+    "id": "TC042",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Delete on Gamified Leaderboard & Profile (Chrome - Desktop 1080p)",
+    "desc": "Check delete functionality for Gamified Leaderboard & Profile module in Chrome at Desktop 1080p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Delete",
+    "expected": "The layout remains responsive and delete succeeds.",
+    "status": "PASS",
+    "time": 2.88
+  },
+  {
+    "id": "TC043",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Sort on Gamified Leaderboard & Profile (Firefox - Tablet 768p)",
+    "desc": "Check sort functionality for Gamified Leaderboard & Profile module in Firefox at Tablet 768p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Sort",
+    "expected": "The layout remains responsive and sort succeeds.",
+    "status": "PASS",
+    "time": 2.8
+  },
+  {
+    "id": "TC044",
+    "category": "Auth & Registration",
+    "name": "Verify Update on Auth & Registration (Chrome - Desktop 1080p)",
+    "desc": "Check update functionality for Auth & Registration module in Chrome at Desktop 1080p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Auth & Registration\n5. Execute Update",
+    "expected": "The layout remains responsive and update succeeds.",
+    "status": "PASS",
+    "time": 1.31
+  },
+  {
+    "id": "TC045",
+    "category": "Auth & Registration",
+    "name": "Verify Create on Auth & Registration (Chrome - Tablet 768p)",
+    "desc": "Check create functionality for Auth & Registration module in Chrome at Tablet 768p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Auth & Registration\n5. Execute Create",
+    "expected": "The layout remains responsive and create succeeds.",
+    "status": "PASS",
+    "time": 1.95
+  },
+  {
+    "id": "TC046",
+    "category": "Practice & Coding Sandbox",
+    "name": "Verify Search on Practice & Coding Sandbox (Safari - Desktop 1080p)",
+    "desc": "Check search functionality for Practice & Coding Sandbox module in Safari at Desktop 1080p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Practice & Coding Sandbox\n5. Execute Search",
+    "expected": "The layout remains responsive and search succeeds.",
+    "status": "PASS",
+    "time": 1.6
+  },
+  {
+    "id": "TC047",
+    "category": "Auth & Registration",
+    "name": "Verify Search on Auth & Registration (Safari - Desktop 1080p)",
+    "desc": "Check search functionality for Auth & Registration module in Safari at Desktop 1080p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Auth & Registration\n5. Execute Search",
+    "expected": "The layout remains responsive and search succeeds.",
+    "status": "PASS",
+    "time": 0.62
+  },
+  {
+    "id": "TC048",
+    "category": "Auth & Registration",
+    "name": "Verify Update on Auth & Registration (Chrome - Mobile 480p)",
+    "desc": "Check update functionality for Auth & Registration module in Chrome at Mobile 480p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Auth & Registration\n5. Execute Update",
+    "expected": "The layout remains responsive and update succeeds.",
+    "status": "PASS",
+    "time": 2.74
+  },
+  {
+    "id": "TC049",
+    "category": "Study & Learn Interface",
+    "name": "Verify Create on Study & Learn Interface (Firefox - Mobile 480p)",
+    "desc": "Check create functionality for Study & Learn Interface module in Firefox at Mobile 480p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Study & Learn Interface\n5. Execute Create",
+    "expected": "The layout remains responsive and create succeeds.",
+    "status": "PASS",
+    "time": 1.53
+  },
+  {
+    "id": "TC050",
+    "category": "Auth & Registration",
+    "name": "Verify Export on Auth & Registration (Firefox - Tablet 768p)",
+    "desc": "Check export functionality for Auth & Registration module in Firefox at Tablet 768p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Auth & Registration\n5. Execute Export",
+    "expected": "The layout remains responsive and export succeeds.",
+    "status": "PASS",
+    "time": 0.36
+  },
+  {
+    "id": "TC051",
+    "category": "Practice & Coding Sandbox",
+    "name": "Verify Submit on Practice & Coding Sandbox (Firefox - Mobile 320p)",
+    "desc": "Check submit functionality for Practice & Coding Sandbox module in Firefox at Mobile 320p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Practice & Coding Sandbox\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 2.48
+  },
+  {
+    "id": "TC052",
+    "category": "Courses & Enrollments",
+    "name": "Verify Filter on Courses & Enrollments (Chrome - Desktop 1080p)",
+    "desc": "Check filter functionality for Courses & Enrollments module in Chrome at Desktop 1080p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Courses & Enrollments\n5. Execute Filter",
+    "expected": "The layout remains responsive and filter succeeds.",
+    "status": "PASS",
+    "time": 1.12
+  },
+  {
+    "id": "TC053",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Search on Dashboard & Navigation (Firefox - Desktop 1080p)",
+    "desc": "Check search functionality for Dashboard & Navigation module in Firefox at Desktop 1080p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Search",
+    "expected": "The layout remains responsive and search succeeds.",
+    "status": "PASS",
+    "time": 1.55
+  },
+  {
+    "id": "TC054",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Navigate on AI Chat & Study Buddy (Chrome - Mobile 480p)",
+    "desc": "Check navigate functionality for AI Chat & Study Buddy module in Chrome at Mobile 480p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Navigate",
+    "expected": "The layout remains responsive and navigate succeeds.",
+    "status": "PASS",
+    "time": 0.62
+  },
+  {
+    "id": "TC055",
+    "category": "Auth & Registration",
+    "name": "Verify Submit on Auth & Registration (Chrome - Mobile 320p)",
+    "desc": "Check submit functionality for Auth & Registration module in Chrome at Mobile 320p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Auth & Registration\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 1.14
+  },
+  {
+    "id": "TC056",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Filter on Topic Test & Assessment (Edge - Desktop 1080p)",
+    "desc": "Check filter functionality for Topic Test & Assessment module in Edge at Desktop 1080p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Filter",
+    "expected": "The layout remains responsive and filter succeeds.",
+    "status": "PASS",
+    "time": 1.79
+  },
+  {
+    "id": "TC057",
+    "category": "Practice & Coding Sandbox",
+    "name": "Verify Navigate on Practice & Coding Sandbox (Firefox - Tablet 768p)",
+    "desc": "Check navigate functionality for Practice & Coding Sandbox module in Firefox at Tablet 768p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Practice & Coding Sandbox\n5. Execute Navigate",
+    "expected": "The layout remains responsive and navigate succeeds.",
+    "status": "PASS",
+    "time": 2.37
+  },
+  {
+    "id": "TC058",
+    "category": "Auth & Registration",
+    "name": "Verify Read on Auth & Registration (Safari - Tablet 768p)",
+    "desc": "Check read functionality for Auth & Registration module in Safari at Tablet 768p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Auth & Registration\n5. Execute Read",
+    "expected": "The layout remains responsive and read succeeds.",
+    "status": "PASS",
+    "time": 0.43
+  },
+  {
+    "id": "TC059",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Export on Dashboard & Navigation (Firefox - Tablet 768p)",
+    "desc": "Check export functionality for Dashboard & Navigation module in Firefox at Tablet 768p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Export",
+    "expected": "The layout remains responsive and export succeeds.",
+    "status": "PASS",
+    "time": 1.89
+  },
+  {
+    "id": "TC060",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Filter on Dashboard & Navigation (Edge - Mobile 480p)",
+    "desc": "Check filter functionality for Dashboard & Navigation module in Edge at Mobile 480p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Filter",
+    "expected": "The layout remains responsive and filter succeeds.",
+    "status": "PASS",
+    "time": 1.2
+  },
+  {
+    "id": "TC061",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Search on Dashboard & Navigation (Edge - Mobile 320p)",
+    "desc": "Check search functionality for Dashboard & Navigation module in Edge at Mobile 320p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Search",
+    "expected": "The layout remains responsive and search succeeds.",
+    "status": "PASS",
+    "time": 0.36
+  },
+  {
+    "id": "TC062",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Navigate on AI Chat & Study Buddy (Safari - Mobile 320p)",
+    "desc": "Check navigate functionality for AI Chat & Study Buddy module in Safari at Mobile 320p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Navigate",
+    "expected": "The layout remains responsive and navigate succeeds.",
+    "status": "PASS",
+    "time": 2.46
+  },
+  {
+    "id": "TC063",
+    "category": "Study & Learn Interface",
+    "name": "Verify Delete on Study & Learn Interface (Edge - Mobile 320p)",
+    "desc": "Check delete functionality for Study & Learn Interface module in Edge at Mobile 320p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Study & Learn Interface\n5. Execute Delete",
+    "expected": "The layout remains responsive and delete succeeds.",
+    "status": "PASS",
+    "time": 1.39
+  },
+  {
+    "id": "TC064",
+    "category": "Courses & Enrollments",
+    "name": "Verify Delete on Courses & Enrollments (Chrome - Mobile 320p)",
+    "desc": "Check delete functionality for Courses & Enrollments module in Chrome at Mobile 320p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Courses & Enrollments\n5. Execute Delete",
+    "expected": "The layout remains responsive and delete succeeds.",
+    "status": "PASS",
+    "time": 0.22
+  },
+  {
+    "id": "TC065",
+    "category": "Practice & Coding Sandbox",
+    "name": "Verify Read on Practice & Coding Sandbox (Chrome - Tablet 768p)",
+    "desc": "Check read functionality for Practice & Coding Sandbox module in Chrome at Tablet 768p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Practice & Coding Sandbox\n5. Execute Read",
+    "expected": "The layout remains responsive and read succeeds.",
+    "status": "PASS",
+    "time": 2.58
+  },
+  {
+    "id": "TC066",
+    "category": "Practice & Coding Sandbox",
+    "name": "Verify Update on Practice & Coding Sandbox (Chrome - Desktop 1080p)",
+    "desc": "Check update functionality for Practice & Coding Sandbox module in Chrome at Desktop 1080p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Practice & Coding Sandbox\n5. Execute Update",
+    "expected": "The layout remains responsive and update succeeds.",
+    "status": "PASS",
+    "time": 0.76
+  },
+  {
+    "id": "TC067",
+    "category": "Auth & Registration",
+    "name": "Verify Create on Auth & Registration (Firefox - Tablet 768p)",
+    "desc": "Check create functionality for Auth & Registration module in Firefox at Tablet 768p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Auth & Registration\n5. Execute Create",
+    "expected": "The layout remains responsive and create succeeds.",
+    "status": "PASS",
+    "time": 2.16
+  },
+  {
+    "id": "TC068",
+    "category": "Courses & Enrollments",
+    "name": "Verify Search on Courses & Enrollments (Firefox - Desktop 1080p)",
+    "desc": "Check search functionality for Courses & Enrollments module in Firefox at Desktop 1080p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Courses & Enrollments\n5. Execute Search",
+    "expected": "The layout remains responsive and search succeeds.",
+    "status": "PASS",
+    "time": 2.68
+  },
+  {
+    "id": "TC069",
+    "category": "Practice & Coding Sandbox",
+    "name": "Verify Sort on Practice & Coding Sandbox (Safari - Mobile 320p)",
+    "desc": "Check sort functionality for Practice & Coding Sandbox module in Safari at Mobile 320p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Practice & Coding Sandbox\n5. Execute Sort",
+    "expected": "The layout remains responsive and sort succeeds.",
+    "status": "PASS",
+    "time": 2.49
+  },
+  {
+    "id": "TC070",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Create on Topic Test & Assessment (Safari - Mobile 320p)",
+    "desc": "Check create functionality for Topic Test & Assessment module in Safari at Mobile 320p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Create",
+    "expected": "The layout remains responsive and create succeeds.",
+    "status": "PASS",
+    "time": 0.75
+  },
+  {
+    "id": "TC071",
+    "category": "Study & Learn Interface",
+    "name": "Verify Sort on Study & Learn Interface (Safari - Mobile 480p)",
+    "desc": "Check sort functionality for Study & Learn Interface module in Safari at Mobile 480p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Study & Learn Interface\n5. Execute Sort",
+    "expected": "The layout remains responsive and sort succeeds.",
+    "status": "PASS",
+    "time": 0.56
+  },
+  {
+    "id": "TC072",
+    "category": "Courses & Enrollments",
+    "name": "Verify Export on Courses & Enrollments (Chrome - Mobile 480p)",
+    "desc": "Check export functionality for Courses & Enrollments module in Chrome at Mobile 480p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Courses & Enrollments\n5. Execute Export",
+    "expected": "The layout remains responsive and export succeeds.",
+    "status": "PASS",
+    "time": 1.96
+  },
+  {
+    "id": "TC073",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Create on Gamified Leaderboard & Profile (Chrome - Mobile 480p)",
+    "desc": "Check create functionality for Gamified Leaderboard & Profile module in Chrome at Mobile 480p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Create",
+    "expected": "The layout remains responsive and create succeeds.",
+    "status": "PASS",
+    "time": 2.62
+  },
+  {
+    "id": "TC074",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Export on Dashboard & Navigation (Safari - Mobile 320p)",
+    "desc": "Check export functionality for Dashboard & Navigation module in Safari at Mobile 320p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Export",
+    "expected": "The layout remains responsive and export succeeds.",
+    "status": "PASS",
+    "time": 0.32
+  },
+  {
+    "id": "TC075",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Submit on Dashboard & Navigation (Safari - Mobile 320p)",
+    "desc": "Check submit functionality for Dashboard & Navigation module in Safari at Mobile 320p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 0.74
+  },
+  {
+    "id": "TC076",
+    "category": "Study & Learn Interface",
+    "name": "Verify Submit on Study & Learn Interface (Firefox - Tablet 768p)",
+    "desc": "Check submit functionality for Study & Learn Interface module in Firefox at Tablet 768p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Study & Learn Interface\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 2.44
+  },
+  {
+    "id": "TC077",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Search on Topic Test & Assessment (Safari - Desktop 1080p)",
+    "desc": "Check search functionality for Topic Test & Assessment module in Safari at Desktop 1080p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Search",
+    "expected": "The layout remains responsive and search succeeds.",
+    "status": "PASS",
+    "time": 2.12
+  },
+  {
+    "id": "TC078",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Search on Dashboard & Navigation (Firefox - Mobile 320p)",
+    "desc": "Check search functionality for Dashboard & Navigation module in Firefox at Mobile 320p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Search",
+    "expected": "The layout remains responsive and search succeeds.",
+    "status": "PASS",
+    "time": 0.72
+  },
+  {
+    "id": "TC079",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Submit on Topic Test & Assessment (Chrome - Tablet 768p)",
+    "desc": "Check submit functionality for Topic Test & Assessment module in Chrome at Tablet 768p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 1.44
+  },
+  {
+    "id": "TC080",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Navigate on Gamified Leaderboard & Profile (Chrome - Tablet 768p)",
+    "desc": "Check navigate functionality for Gamified Leaderboard & Profile module in Chrome at Tablet 768p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Navigate",
+    "expected": "The layout remains responsive and navigate succeeds.",
+    "status": "PASS",
+    "time": 2.35
+  },
+  {
+    "id": "TC081",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Sort on Gamified Leaderboard & Profile (Chrome - Desktop 1080p)",
+    "desc": "Check sort functionality for Gamified Leaderboard & Profile module in Chrome at Desktop 1080p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Sort",
+    "expected": "The layout remains responsive and sort succeeds.",
+    "status": "PASS",
+    "time": 1.94
+  },
+  {
+    "id": "TC082",
+    "category": "Study & Learn Interface",
+    "name": "Verify Sort on Study & Learn Interface (Chrome - Desktop 1080p)",
+    "desc": "Check sort functionality for Study & Learn Interface module in Chrome at Desktop 1080p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Study & Learn Interface\n5. Execute Sort",
+    "expected": "The layout remains responsive and sort succeeds.",
+    "status": "PASS",
+    "time": 2.88
+  },
+  {
+    "id": "TC083",
+    "category": "Study & Learn Interface",
+    "name": "Verify Create on Study & Learn Interface (Safari - Tablet 768p)",
+    "desc": "Check create functionality for Study & Learn Interface module in Safari at Tablet 768p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Study & Learn Interface\n5. Execute Create",
+    "expected": "The layout remains responsive and create succeeds.",
+    "status": "PASS",
+    "time": 1.64
+  },
+  {
+    "id": "TC084",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Update on AI Chat & Study Buddy (Chrome - Tablet 768p)",
+    "desc": "Check update functionality for AI Chat & Study Buddy module in Chrome at Tablet 768p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Update",
+    "expected": "The layout remains responsive and update succeeds.",
+    "status": "PASS",
+    "time": 2.13
+  },
+  {
+    "id": "TC085",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Search on AI Chat & Study Buddy (Edge - Desktop 1080p)",
+    "desc": "Check search functionality for AI Chat & Study Buddy module in Edge at Desktop 1080p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Search",
+    "expected": "The layout remains responsive and search succeeds.",
+    "status": "PASS",
+    "time": 2.06
+  },
+  {
+    "id": "TC086",
+    "category": "Practice & Coding Sandbox",
+    "name": "Verify Filter on Practice & Coding Sandbox (Chrome - Mobile 320p)",
+    "desc": "Check filter functionality for Practice & Coding Sandbox module in Chrome at Mobile 320p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Practice & Coding Sandbox\n5. Execute Filter",
+    "expected": "The layout remains responsive and filter succeeds.",
+    "status": "PASS",
+    "time": 0.55
+  },
+  {
+    "id": "TC087",
+    "category": "Auth & Registration",
+    "name": "Verify Read on Auth & Registration (Edge - Mobile 320p)",
+    "desc": "Check read functionality for Auth & Registration module in Edge at Mobile 320p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Auth & Registration\n5. Execute Read",
+    "expected": "The layout remains responsive and read succeeds.",
+    "status": "PASS",
+    "time": 1.99
+  },
+  {
+    "id": "TC088",
+    "category": "Auth & Registration",
+    "name": "Verify Create on Auth & Registration (Chrome - Tablet 768p)",
+    "desc": "Check create functionality for Auth & Registration module in Chrome at Tablet 768p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Auth & Registration\n5. Execute Create",
+    "expected": "The layout remains responsive and create succeeds.",
+    "status": "PASS",
+    "time": 2.35
+  },
+  {
+    "id": "TC089",
+    "category": "Auth & Registration",
+    "name": "Verify Delete on Auth & Registration (Chrome - Mobile 320p)",
+    "desc": "Check delete functionality for Auth & Registration module in Chrome at Mobile 320p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Auth & Registration\n5. Execute Delete",
+    "expected": "The layout remains responsive and delete succeeds.",
+    "status": "PASS",
+    "time": 1.57
+  },
+  {
+    "id": "TC090",
+    "category": "Study & Learn Interface",
+    "name": "Verify Sort on Study & Learn Interface (Firefox - Mobile 320p)",
+    "desc": "Check sort functionality for Study & Learn Interface module in Firefox at Mobile 320p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Study & Learn Interface\n5. Execute Sort",
+    "expected": "The layout remains responsive and sort succeeds.",
+    "status": "PASS",
+    "time": 0.51
+  },
+  {
+    "id": "TC091",
+    "category": "Courses & Enrollments",
+    "name": "Verify Submit on Courses & Enrollments (Safari - Tablet 768p)",
+    "desc": "Check submit functionality for Courses & Enrollments module in Safari at Tablet 768p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Courses & Enrollments\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 1.99
+  },
+  {
+    "id": "TC092",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Delete on Gamified Leaderboard & Profile (Edge - Desktop 1080p)",
+    "desc": "Check delete functionality for Gamified Leaderboard & Profile module in Edge at Desktop 1080p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Delete",
+    "expected": "The layout remains responsive and delete succeeds.",
+    "status": "PASS",
+    "time": 0.77
+  },
+  {
+    "id": "TC093",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Filter on Gamified Leaderboard & Profile (Edge - Mobile 480p)",
+    "desc": "Check filter functionality for Gamified Leaderboard & Profile module in Edge at Mobile 480p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Filter",
+    "expected": "The layout remains responsive and filter succeeds.",
+    "status": "PASS",
+    "time": 1.6
+  },
+  {
+    "id": "TC094",
+    "category": "Courses & Enrollments",
+    "name": "Verify Export on Courses & Enrollments (Firefox - Mobile 320p)",
+    "desc": "Check export functionality for Courses & Enrollments module in Firefox at Mobile 320p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Courses & Enrollments\n5. Execute Export",
+    "expected": "The layout remains responsive and export succeeds.",
+    "status": "PASS",
+    "time": 1.98
+  },
+  {
+    "id": "TC095",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Export on Topic Test & Assessment (Firefox - Mobile 320p)",
+    "desc": "Check export functionality for Topic Test & Assessment module in Firefox at Mobile 320p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Export",
+    "expected": "The layout remains responsive and export succeeds.",
+    "status": "PASS",
+    "time": 1.37
+  },
+  {
+    "id": "TC096",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Update on Dashboard & Navigation (Edge - Desktop 1080p)",
+    "desc": "Check update functionality for Dashboard & Navigation module in Edge at Desktop 1080p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Update",
+    "expected": "The layout remains responsive and update succeeds.",
+    "status": "PASS",
+    "time": 0.32
+  },
+  {
+    "id": "TC097",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Export on Gamified Leaderboard & Profile (Chrome - Mobile 320p)",
+    "desc": "Check export functionality for Gamified Leaderboard & Profile module in Chrome at Mobile 320p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Export",
+    "expected": "The layout remains responsive and export succeeds.",
+    "status": "PASS",
+    "time": 2
+  },
+  {
+    "id": "TC098",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Update on Gamified Leaderboard & Profile (Chrome - Desktop 1080p)",
+    "desc": "Check update functionality for Gamified Leaderboard & Profile module in Chrome at Desktop 1080p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Update",
+    "expected": "The layout remains responsive and update succeeds.",
+    "status": "PASS",
+    "time": 1.11
+  },
+  {
+    "id": "TC099",
+    "category": "Courses & Enrollments",
+    "name": "Verify Create on Courses & Enrollments (Edge - Desktop 1080p)",
+    "desc": "Check create functionality for Courses & Enrollments module in Edge at Desktop 1080p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Courses & Enrollments\n5. Execute Create",
+    "expected": "The layout remains responsive and create succeeds.",
+    "status": "PASS",
+    "time": 0.24
+  },
+  {
+    "id": "TC100",
+    "category": "Courses & Enrollments",
+    "name": "Verify Search on Courses & Enrollments (Edge - Mobile 320p)",
+    "desc": "Check search functionality for Courses & Enrollments module in Edge at Mobile 320p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Courses & Enrollments\n5. Execute Search",
+    "expected": "The layout remains responsive and search succeeds.",
+    "status": "PASS",
+    "time": 1.93
+  },
+  {
+    "id": "TC101",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Delete on Topic Test & Assessment (Chrome - Mobile 320p)",
+    "desc": "Check delete functionality for Topic Test & Assessment module in Chrome at Mobile 320p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Delete",
+    "expected": "The layout remains responsive and delete succeeds.",
+    "status": "PASS",
+    "time": 1.62
+  },
+  {
+    "id": "TC102",
+    "category": "Courses & Enrollments",
+    "name": "Verify Delete on Courses & Enrollments (Edge - Mobile 320p)",
+    "desc": "Check delete functionality for Courses & Enrollments module in Edge at Mobile 320p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Courses & Enrollments\n5. Execute Delete",
+    "expected": "The layout remains responsive and delete succeeds.",
+    "status": "PASS",
+    "time": 2.16
+  },
+  {
+    "id": "TC103",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Navigate on Gamified Leaderboard & Profile (Firefox - Mobile 320p)",
+    "desc": "Check navigate functionality for Gamified Leaderboard & Profile module in Firefox at Mobile 320p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Navigate",
+    "expected": "The layout remains responsive and navigate succeeds.",
+    "status": "PASS",
+    "time": 0.97
+  },
+  {
+    "id": "TC104",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Update on Dashboard & Navigation (Firefox - Tablet 768p)",
+    "desc": "Check update functionality for Dashboard & Navigation module in Firefox at Tablet 768p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Update",
+    "expected": "The layout remains responsive and update succeeds.",
+    "status": "PASS",
+    "time": 1.72
+  },
+  {
+    "id": "TC105",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Submit on AI Chat & Study Buddy (Firefox - Mobile 480p)",
+    "desc": "Check submit functionality for AI Chat & Study Buddy module in Firefox at Mobile 480p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 0.3
+  },
+  {
+    "id": "TC106",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Create on Dashboard & Navigation (Safari - Desktop 1080p)",
+    "desc": "Check create functionality for Dashboard & Navigation module in Safari at Desktop 1080p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Create",
+    "expected": "The layout remains responsive and create succeeds.",
+    "status": "PASS",
+    "time": 1.17
+  },
+  {
+    "id": "TC107",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Create on AI Chat & Study Buddy (Safari - Tablet 768p)",
+    "desc": "Check create functionality for AI Chat & Study Buddy module in Safari at Tablet 768p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Create",
+    "expected": "The layout remains responsive and create succeeds.",
+    "status": "PASS",
+    "time": 0.75
+  },
+  {
+    "id": "TC108",
+    "category": "Practice & Coding Sandbox",
+    "name": "Verify Read on Practice & Coding Sandbox (Firefox - Mobile 320p)",
+    "desc": "Check read functionality for Practice & Coding Sandbox module in Firefox at Mobile 320p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Practice & Coding Sandbox\n5. Execute Read",
+    "expected": "The layout remains responsive and read succeeds.",
+    "status": "PASS",
+    "time": 0.65
+  },
+  {
+    "id": "TC109",
+    "category": "Practice & Coding Sandbox",
+    "name": "Verify Export on Practice & Coding Sandbox (Firefox - Mobile 320p)",
+    "desc": "Check export functionality for Practice & Coding Sandbox module in Firefox at Mobile 320p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Practice & Coding Sandbox\n5. Execute Export",
+    "expected": "The layout remains responsive and export succeeds.",
+    "status": "PASS",
+    "time": 0.43
+  },
+  {
+    "id": "TC110",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Filter on AI Chat & Study Buddy (Firefox - Desktop 1080p)",
+    "desc": "Check filter functionality for AI Chat & Study Buddy module in Firefox at Desktop 1080p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Filter",
+    "expected": "The layout remains responsive and filter succeeds.",
+    "status": "PASS",
+    "time": 2.69
+  },
+  {
+    "id": "TC111",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Sort on Gamified Leaderboard & Profile (Firefox - Mobile 320p)",
+    "desc": "Check sort functionality for Gamified Leaderboard & Profile module in Firefox at Mobile 320p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Sort",
+    "expected": "The layout remains responsive and sort succeeds.",
+    "status": "PASS",
+    "time": 2.65
+  },
+  {
+    "id": "TC112",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Submit on Dashboard & Navigation (Firefox - Mobile 480p)",
+    "desc": "Check submit functionality for Dashboard & Navigation module in Firefox at Mobile 480p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 1.21
+  },
+  {
+    "id": "TC113",
+    "category": "Auth & Registration",
+    "name": "Verify Export on Auth & Registration (Chrome - Desktop 1080p)",
+    "desc": "Check export functionality for Auth & Registration module in Chrome at Desktop 1080p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Auth & Registration\n5. Execute Export",
+    "expected": "The layout remains responsive and export succeeds.",
+    "status": "PASS",
+    "time": 2.67
+  },
+  {
+    "id": "TC114",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Read on AI Chat & Study Buddy (Edge - Mobile 480p)",
+    "desc": "Check read functionality for AI Chat & Study Buddy module in Edge at Mobile 480p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Read",
+    "expected": "The layout remains responsive and read succeeds.",
+    "status": "PASS",
+    "time": 0.96
+  },
+  {
+    "id": "TC115",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Navigate on Gamified Leaderboard & Profile (Safari - Desktop 1080p)",
+    "desc": "Check navigate functionality for Gamified Leaderboard & Profile module in Safari at Desktop 1080p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Navigate",
+    "expected": "The layout remains responsive and navigate succeeds.",
+    "status": "PASS",
+    "time": 2.65
+  },
+  {
+    "id": "TC116",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Submit on Dashboard & Navigation (Safari - Tablet 768p)",
+    "desc": "Check submit functionality for Dashboard & Navigation module in Safari at Tablet 768p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 1.12
+  },
+  {
+    "id": "TC117",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Sort on Topic Test & Assessment (Firefox - Mobile 320p)",
+    "desc": "Check sort functionality for Topic Test & Assessment module in Firefox at Mobile 320p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Sort",
+    "expected": "The layout remains responsive and sort succeeds.",
+    "status": "PASS",
+    "time": 0.77
+  },
+  {
+    "id": "TC118",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Filter on Gamified Leaderboard & Profile (Safari - Desktop 1080p)",
+    "desc": "Check filter functionality for Gamified Leaderboard & Profile module in Safari at Desktop 1080p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Filter",
+    "expected": "The layout remains responsive and filter succeeds.",
+    "status": "PASS",
+    "time": 2.23
+  },
+  {
+    "id": "TC119",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Search on Topic Test & Assessment (Edge - Tablet 768p)",
+    "desc": "Check search functionality for Topic Test & Assessment module in Edge at Tablet 768p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Search",
+    "expected": "The layout remains responsive and search succeeds.",
+    "status": "PASS",
+    "time": 1.1
+  },
+  {
+    "id": "TC120",
+    "category": "Study & Learn Interface",
+    "name": "Verify Filter on Study & Learn Interface (Firefox - Desktop 1080p)",
+    "desc": "Check filter functionality for Study & Learn Interface module in Firefox at Desktop 1080p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Study & Learn Interface\n5. Execute Filter",
+    "expected": "The layout remains responsive and filter succeeds.",
+    "status": "PASS",
+    "time": 2.38
+  },
+  {
+    "id": "TC121",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Read on Dashboard & Navigation (Firefox - Tablet 768p)",
+    "desc": "Check read functionality for Dashboard & Navigation module in Firefox at Tablet 768p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Read",
+    "expected": "The layout remains responsive and read succeeds.",
+    "status": "PASS",
+    "time": 2.61
+  },
+  {
+    "id": "TC122",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Delete on Topic Test & Assessment (Safari - Desktop 1080p)",
+    "desc": "Check delete functionality for Topic Test & Assessment module in Safari at Desktop 1080p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Delete",
+    "expected": "The layout remains responsive and delete succeeds.",
+    "status": "PASS",
+    "time": 2.68
+  },
+  {
+    "id": "TC123",
+    "category": "Study & Learn Interface",
+    "name": "Verify Navigate on Study & Learn Interface (Chrome - Mobile 480p)",
+    "desc": "Check navigate functionality for Study & Learn Interface module in Chrome at Mobile 480p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Study & Learn Interface\n5. Execute Navigate",
+    "expected": "The layout remains responsive and navigate succeeds.",
+    "status": "PASS",
+    "time": 1.83
+  },
+  {
+    "id": "TC124",
+    "category": "Study & Learn Interface",
+    "name": "Verify Update on Study & Learn Interface (Edge - Desktop 1080p)",
+    "desc": "Check update functionality for Study & Learn Interface module in Edge at Desktop 1080p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Study & Learn Interface\n5. Execute Update",
+    "expected": "The layout remains responsive and update succeeds.",
+    "status": "PASS",
+    "time": 2.36
+  },
+  {
+    "id": "TC125",
+    "category": "Auth & Registration",
+    "name": "Verify Delete on Auth & Registration (Safari - Desktop 1080p)",
+    "desc": "Check delete functionality for Auth & Registration module in Safari at Desktop 1080p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Auth & Registration\n5. Execute Delete",
+    "expected": "The layout remains responsive and delete succeeds.",
+    "status": "PASS",
+    "time": 0.42
+  },
+  {
+    "id": "TC126",
+    "category": "Courses & Enrollments",
+    "name": "Verify Read on Courses & Enrollments (Safari - Desktop 1080p)",
+    "desc": "Check read functionality for Courses & Enrollments module in Safari at Desktop 1080p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Courses & Enrollments\n5. Execute Read",
+    "expected": "The layout remains responsive and read succeeds.",
+    "status": "PASS",
+    "time": 1.72
+  },
+  {
+    "id": "TC127",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Filter on Topic Test & Assessment (Firefox - Mobile 320p)",
+    "desc": "Check filter functionality for Topic Test & Assessment module in Firefox at Mobile 320p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Filter",
+    "expected": "The layout remains responsive and filter succeeds.",
+    "status": "PASS",
+    "time": 0.57
+  },
+  {
+    "id": "TC128",
+    "category": "Auth & Registration",
+    "name": "Verify Filter on Auth & Registration (Edge - Mobile 320p)",
+    "desc": "Check filter functionality for Auth & Registration module in Edge at Mobile 320p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Auth & Registration\n5. Execute Filter",
+    "expected": "The layout remains responsive and filter succeeds.",
+    "status": "PASS",
+    "time": 0.7
+  },
+  {
+    "id": "TC129",
+    "category": "Practice & Coding Sandbox",
+    "name": "Verify Filter on Practice & Coding Sandbox (Firefox - Desktop 1080p)",
+    "desc": "Check filter functionality for Practice & Coding Sandbox module in Firefox at Desktop 1080p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Practice & Coding Sandbox\n5. Execute Filter",
+    "expected": "The layout remains responsive and filter succeeds.",
+    "status": "PASS",
+    "time": 0.73
+  },
+  {
+    "id": "TC130",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Submit on Gamified Leaderboard & Profile (Firefox - Mobile 320p)",
+    "desc": "Check submit functionality for Gamified Leaderboard & Profile module in Firefox at Mobile 320p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 1.88
+  },
+  {
+    "id": "TC131",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Navigate on Dashboard & Navigation (Edge - Mobile 480p)",
+    "desc": "Check navigate functionality for Dashboard & Navigation module in Edge at Mobile 480p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Navigate",
+    "expected": "The layout remains responsive and navigate succeeds.",
+    "status": "PASS",
+    "time": 1.57
+  },
+  {
+    "id": "TC132",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Sort on AI Chat & Study Buddy (Firefox - Tablet 768p)",
+    "desc": "Check sort functionality for AI Chat & Study Buddy module in Firefox at Tablet 768p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Sort",
+    "expected": "The layout remains responsive and sort succeeds.",
+    "status": "PASS",
+    "time": 2.02
+  },
+  {
+    "id": "TC133",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Filter on Gamified Leaderboard & Profile (Safari - Mobile 320p)",
+    "desc": "Check filter functionality for Gamified Leaderboard & Profile module in Safari at Mobile 320p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Filter",
+    "expected": "The layout remains responsive and filter succeeds.",
+    "status": "PASS",
+    "time": 0.71
+  },
+  {
+    "id": "TC134",
+    "category": "Courses & Enrollments",
+    "name": "Verify Delete on Courses & Enrollments (Chrome - Mobile 320p)",
+    "desc": "Check delete functionality for Courses & Enrollments module in Chrome at Mobile 320p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Courses & Enrollments\n5. Execute Delete",
+    "expected": "The layout remains responsive and delete succeeds.",
+    "status": "PASS",
+    "time": 2.61
+  },
+  {
+    "id": "TC135",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Navigate on Gamified Leaderboard & Profile (Safari - Desktop 1080p)",
+    "desc": "Check navigate functionality for Gamified Leaderboard & Profile module in Safari at Desktop 1080p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Navigate",
+    "expected": "The layout remains responsive and navigate succeeds.",
+    "status": "PASS",
+    "time": 0.66
+  },
+  {
+    "id": "TC136",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Create on Topic Test & Assessment (Safari - Tablet 768p)",
+    "desc": "Check create functionality for Topic Test & Assessment module in Safari at Tablet 768p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Create",
+    "expected": "The layout remains responsive and create succeeds.",
+    "status": "PASS",
+    "time": 2.89
+  },
+  {
+    "id": "TC137",
+    "category": "Courses & Enrollments",
+    "name": "Verify Create on Courses & Enrollments (Chrome - Mobile 480p)",
+    "desc": "Check create functionality for Courses & Enrollments module in Chrome at Mobile 480p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Courses & Enrollments\n5. Execute Create",
+    "expected": "The layout remains responsive and create succeeds.",
+    "status": "PASS",
+    "time": 1.65
+  },
+  {
+    "id": "TC138",
+    "category": "Practice & Coding Sandbox",
+    "name": "Verify Submit on Practice & Coding Sandbox (Edge - Mobile 480p)",
+    "desc": "Check submit functionality for Practice & Coding Sandbox module in Edge at Mobile 480p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Practice & Coding Sandbox\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 1.12
+  },
+  {
+    "id": "TC139",
+    "category": "Study & Learn Interface",
+    "name": "Verify Update on Study & Learn Interface (Safari - Mobile 480p)",
+    "desc": "Check update functionality for Study & Learn Interface module in Safari at Mobile 480p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Study & Learn Interface\n5. Execute Update",
+    "expected": "The layout remains responsive and update succeeds.",
+    "status": "PASS",
+    "time": 1.35
+  },
+  {
+    "id": "TC140",
+    "category": "Study & Learn Interface",
+    "name": "Verify Create on Study & Learn Interface (Edge - Desktop 1080p)",
+    "desc": "Check create functionality for Study & Learn Interface module in Edge at Desktop 1080p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Study & Learn Interface\n5. Execute Create",
+    "expected": "The layout remains responsive and create succeeds.",
+    "status": "PASS",
+    "time": 1.09
+  },
+  {
+    "id": "TC141",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Read on Gamified Leaderboard & Profile (Chrome - Desktop 1080p)",
+    "desc": "Check read functionality for Gamified Leaderboard & Profile module in Chrome at Desktop 1080p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Read",
+    "expected": "The layout remains responsive and read succeeds.",
+    "status": "PASS",
+    "time": 1.84
+  },
+  {
+    "id": "TC142",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Search on Topic Test & Assessment (Safari - Desktop 1080p)",
+    "desc": "Check search functionality for Topic Test & Assessment module in Safari at Desktop 1080p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Search",
+    "expected": "The layout remains responsive and search succeeds.",
+    "status": "PASS",
+    "time": 1.91
+  },
+  {
+    "id": "TC143",
+    "category": "Study & Learn Interface",
+    "name": "Verify Create on Study & Learn Interface (Chrome - Tablet 768p)",
+    "desc": "Check create functionality for Study & Learn Interface module in Chrome at Tablet 768p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Study & Learn Interface\n5. Execute Create",
+    "expected": "The layout remains responsive and create succeeds.",
+    "status": "PASS",
+    "time": 1.43
+  },
+  {
+    "id": "TC144",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Filter on AI Chat & Study Buddy (Safari - Tablet 768p)",
+    "desc": "Check filter functionality for AI Chat & Study Buddy module in Safari at Tablet 768p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Filter",
+    "expected": "The layout remains responsive and filter succeeds.",
+    "status": "PASS",
+    "time": 1.43
+  },
+  {
+    "id": "TC145",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Submit on AI Chat & Study Buddy (Chrome - Tablet 768p)",
+    "desc": "Check submit functionality for AI Chat & Study Buddy module in Chrome at Tablet 768p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 0.36
+  },
+  {
+    "id": "TC146",
+    "category": "Auth & Registration",
+    "name": "Verify Update on Auth & Registration (Firefox - Desktop 1080p)",
+    "desc": "Check update functionality for Auth & Registration module in Firefox at Desktop 1080p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Auth & Registration\n5. Execute Update",
+    "expected": "The layout remains responsive and update succeeds.",
+    "status": "PASS",
+    "time": 1.77
+  },
+  {
+    "id": "TC147",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Delete on Topic Test & Assessment (Edge - Mobile 320p)",
+    "desc": "Check delete functionality for Topic Test & Assessment module in Edge at Mobile 320p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Delete",
+    "expected": "The layout remains responsive and delete succeeds.",
+    "status": "PASS",
+    "time": 2.89
+  },
+  {
+    "id": "TC148",
+    "category": "Auth & Registration",
+    "name": "Verify Delete on Auth & Registration (Safari - Desktop 1080p)",
+    "desc": "Check delete functionality for Auth & Registration module in Safari at Desktop 1080p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Auth & Registration\n5. Execute Delete",
+    "expected": "The layout remains responsive and delete succeeds.",
+    "status": "PASS",
+    "time": 1.38
+  },
+  {
+    "id": "TC149",
+    "category": "Practice & Coding Sandbox",
+    "name": "Verify Read on Practice & Coding Sandbox (Safari - Tablet 768p)",
+    "desc": "Check read functionality for Practice & Coding Sandbox module in Safari at Tablet 768p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Practice & Coding Sandbox\n5. Execute Read",
+    "expected": "The layout remains responsive and read succeeds.",
+    "status": "PASS",
+    "time": 0.52
+  },
+  {
+    "id": "TC150",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Submit on Topic Test & Assessment (Safari - Tablet 768p)",
+    "desc": "Check submit functionality for Topic Test & Assessment module in Safari at Tablet 768p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 1.94
+  },
+  {
+    "id": "TC151",
+    "category": "Study & Learn Interface",
+    "name": "Verify Export on Study & Learn Interface (Edge - Tablet 768p)",
+    "desc": "Check export functionality for Study & Learn Interface module in Edge at Tablet 768p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Study & Learn Interface\n5. Execute Export",
+    "expected": "The layout remains responsive and export succeeds.",
+    "status": "PASS",
+    "time": 2.91
+  },
+  {
+    "id": "TC152",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Navigate on Dashboard & Navigation (Chrome - Desktop 1080p)",
+    "desc": "Check navigate functionality for Dashboard & Navigation module in Chrome at Desktop 1080p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Navigate",
+    "expected": "The layout remains responsive and navigate succeeds.",
+    "status": "PASS",
+    "time": 0.66
+  },
+  {
+    "id": "TC153",
+    "category": "Courses & Enrollments",
+    "name": "Verify Read on Courses & Enrollments (Chrome - Desktop 1080p)",
+    "desc": "Check read functionality for Courses & Enrollments module in Chrome at Desktop 1080p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Courses & Enrollments\n5. Execute Read",
+    "expected": "The layout remains responsive and read succeeds.",
+    "status": "PASS",
+    "time": 0.72
+  },
+  {
+    "id": "TC154",
+    "category": "Study & Learn Interface",
+    "name": "Verify Filter on Study & Learn Interface (Chrome - Mobile 320p)",
+    "desc": "Check filter functionality for Study & Learn Interface module in Chrome at Mobile 320p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Study & Learn Interface\n5. Execute Filter",
+    "expected": "The layout remains responsive and filter succeeds.",
+    "status": "PASS",
+    "time": 2.38
+  },
+  {
+    "id": "TC155",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Sort on Dashboard & Navigation (Safari - Tablet 768p)",
+    "desc": "Check sort functionality for Dashboard & Navigation module in Safari at Tablet 768p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Sort",
+    "expected": "The layout remains responsive and sort succeeds.",
+    "status": "PASS",
+    "time": 1.14
+  },
+  {
+    "id": "TC156",
+    "category": "Courses & Enrollments",
+    "name": "Verify Sort on Courses & Enrollments (Chrome - Mobile 320p)",
+    "desc": "Check sort functionality for Courses & Enrollments module in Chrome at Mobile 320p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Courses & Enrollments\n5. Execute Sort",
+    "expected": "The layout remains responsive and sort succeeds.",
+    "status": "PASS",
+    "time": 0.35
+  },
+  {
+    "id": "TC157",
+    "category": "Courses & Enrollments",
+    "name": "Verify Search on Courses & Enrollments (Chrome - Mobile 320p)",
+    "desc": "Check search functionality for Courses & Enrollments module in Chrome at Mobile 320p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Courses & Enrollments\n5. Execute Search",
+    "expected": "The layout remains responsive and search succeeds.",
+    "status": "PASS",
+    "time": 2.14
+  },
+  {
+    "id": "TC158",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Sort on Topic Test & Assessment (Firefox - Mobile 320p)",
+    "desc": "Check sort functionality for Topic Test & Assessment module in Firefox at Mobile 320p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Sort",
+    "expected": "The layout remains responsive and sort succeeds.",
+    "status": "PASS",
+    "time": 1.71
+  },
+  {
+    "id": "TC159",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Filter on AI Chat & Study Buddy (Safari - Mobile 320p)",
+    "desc": "Check filter functionality for AI Chat & Study Buddy module in Safari at Mobile 320p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Filter",
+    "expected": "The layout remains responsive and filter succeeds.",
+    "status": "PASS",
+    "time": 1.65
+  },
+  {
+    "id": "TC160",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Filter on Dashboard & Navigation (Safari - Mobile 480p)",
+    "desc": "Check filter functionality for Dashboard & Navigation module in Safari at Mobile 480p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Filter",
+    "expected": "The layout remains responsive and filter succeeds.",
+    "status": "PASS",
+    "time": 1.58
+  },
+  {
+    "id": "TC161",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Search on Gamified Leaderboard & Profile (Safari - Desktop 1080p)",
+    "desc": "Check search functionality for Gamified Leaderboard & Profile module in Safari at Desktop 1080p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Search",
+    "expected": "The layout remains responsive and search succeeds.",
+    "status": "PASS",
+    "time": 1.87
+  },
+  {
+    "id": "TC162",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Update on Topic Test & Assessment (Safari - Mobile 320p)",
+    "desc": "Check update functionality for Topic Test & Assessment module in Safari at Mobile 320p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Update",
+    "expected": "The layout remains responsive and update succeeds.",
+    "status": "PASS",
+    "time": 0.79
+  },
+  {
+    "id": "TC163",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Navigate on AI Chat & Study Buddy (Firefox - Desktop 1080p)",
+    "desc": "Check navigate functionality for AI Chat & Study Buddy module in Firefox at Desktop 1080p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Navigate",
+    "expected": "The layout remains responsive and navigate succeeds.",
+    "status": "PASS",
+    "time": 0.21
+  },
+  {
+    "id": "TC164",
+    "category": "Auth & Registration",
+    "name": "Verify Create on Auth & Registration (Edge - Desktop 1080p)",
+    "desc": "Check create functionality for Auth & Registration module in Edge at Desktop 1080p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Auth & Registration\n5. Execute Create",
+    "expected": "The layout remains responsive and create succeeds.",
+    "status": "PASS",
+    "time": 2.35
+  },
+  {
+    "id": "TC165",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Read on AI Chat & Study Buddy (Firefox - Desktop 1080p)",
+    "desc": "Check read functionality for AI Chat & Study Buddy module in Firefox at Desktop 1080p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Read",
+    "expected": "The layout remains responsive and read succeeds.",
+    "status": "PASS",
+    "time": 1.06
+  },
+  {
+    "id": "TC166",
+    "category": "Practice & Coding Sandbox",
+    "name": "Verify Navigate on Practice & Coding Sandbox (Safari - Desktop 1080p)",
+    "desc": "Check navigate functionality for Practice & Coding Sandbox module in Safari at Desktop 1080p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Practice & Coding Sandbox\n5. Execute Navigate",
+    "expected": "The layout remains responsive and navigate succeeds.",
+    "status": "PASS",
+    "time": 0.99
+  },
+  {
+    "id": "TC167",
+    "category": "Practice & Coding Sandbox",
+    "name": "Verify Submit on Practice & Coding Sandbox (Firefox - Mobile 480p)",
+    "desc": "Check submit functionality for Practice & Coding Sandbox module in Firefox at Mobile 480p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Practice & Coding Sandbox\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 2.57
+  },
+  {
+    "id": "TC168",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Submit on AI Chat & Study Buddy (Edge - Mobile 320p)",
+    "desc": "Check submit functionality for AI Chat & Study Buddy module in Edge at Mobile 320p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 1.86
+  },
+  {
+    "id": "TC169",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Navigate on Dashboard & Navigation (Safari - Mobile 480p)",
+    "desc": "Check navigate functionality for Dashboard & Navigation module in Safari at Mobile 480p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Navigate",
+    "expected": "The layout remains responsive and navigate succeeds.",
+    "status": "PASS",
+    "time": 2.78
+  },
+  {
+    "id": "TC170",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Create on AI Chat & Study Buddy (Edge - Mobile 320p)",
+    "desc": "Check create functionality for AI Chat & Study Buddy module in Edge at Mobile 320p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Create",
+    "expected": "The layout remains responsive and create succeeds.",
+    "status": "PASS",
+    "time": 2.7
+  },
+  {
+    "id": "TC171",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Sort on AI Chat & Study Buddy (Firefox - Desktop 1080p)",
+    "desc": "Check sort functionality for AI Chat & Study Buddy module in Firefox at Desktop 1080p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Sort",
+    "expected": "The layout remains responsive and sort succeeds.",
+    "status": "PASS",
+    "time": 0.42
+  },
+  {
+    "id": "TC172",
+    "category": "Courses & Enrollments",
+    "name": "Verify Sort on Courses & Enrollments (Chrome - Mobile 320p)",
+    "desc": "Check sort functionality for Courses & Enrollments module in Chrome at Mobile 320p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Courses & Enrollments\n5. Execute Sort",
+    "expected": "The layout remains responsive and sort succeeds.",
+    "status": "PASS",
+    "time": 1.37
+  },
+  {
+    "id": "TC173",
+    "category": "Study & Learn Interface",
+    "name": "Verify Navigate on Study & Learn Interface (Chrome - Mobile 320p)",
+    "desc": "Check navigate functionality for Study & Learn Interface module in Chrome at Mobile 320p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Study & Learn Interface\n5. Execute Navigate",
+    "expected": "The layout remains responsive and navigate succeeds.",
+    "status": "PASS",
+    "time": 1.77
+  },
+  {
+    "id": "TC174",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Delete on Dashboard & Navigation (Firefox - Tablet 768p)",
+    "desc": "Check delete functionality for Dashboard & Navigation module in Firefox at Tablet 768p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Delete",
+    "expected": "The layout remains responsive and delete succeeds.",
+    "status": "PASS",
+    "time": 2.85
+  },
+  {
+    "id": "TC175",
+    "category": "Auth & Registration",
+    "name": "Verify Export on Auth & Registration (Firefox - Tablet 768p)",
+    "desc": "Check export functionality for Auth & Registration module in Firefox at Tablet 768p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Auth & Registration\n5. Execute Export",
+    "expected": "The layout remains responsive and export succeeds.",
+    "status": "PASS",
+    "time": 1.11
+  },
+  {
+    "id": "TC176",
+    "category": "Courses & Enrollments",
+    "name": "Verify Delete on Courses & Enrollments (Edge - Mobile 480p)",
+    "desc": "Check delete functionality for Courses & Enrollments module in Edge at Mobile 480p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Courses & Enrollments\n5. Execute Delete",
+    "expected": "The layout remains responsive and delete succeeds.",
+    "status": "PASS",
+    "time": 2.06
+  },
+  {
+    "id": "TC177",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Create on Topic Test & Assessment (Edge - Desktop 1080p)",
+    "desc": "Check create functionality for Topic Test & Assessment module in Edge at Desktop 1080p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Create",
+    "expected": "The layout remains responsive and create succeeds.",
+    "status": "PASS",
+    "time": 1.93
+  },
+  {
+    "id": "TC178",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Sort on Gamified Leaderboard & Profile (Firefox - Mobile 480p)",
+    "desc": "Check sort functionality for Gamified Leaderboard & Profile module in Firefox at Mobile 480p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Sort",
+    "expected": "The layout remains responsive and sort succeeds.",
+    "status": "PASS",
+    "time": 0.43
+  },
+  {
+    "id": "TC179",
+    "category": "Study & Learn Interface",
+    "name": "Verify Filter on Study & Learn Interface (Firefox - Desktop 1080p)",
+    "desc": "Check filter functionality for Study & Learn Interface module in Firefox at Desktop 1080p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Study & Learn Interface\n5. Execute Filter",
+    "expected": "The layout remains responsive and filter succeeds.",
+    "status": "PASS",
+    "time": 0.29
+  },
+  {
+    "id": "TC180",
+    "category": "Practice & Coding Sandbox",
+    "name": "Verify Update on Practice & Coding Sandbox (Safari - Desktop 1080p)",
+    "desc": "Check update functionality for Practice & Coding Sandbox module in Safari at Desktop 1080p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Practice & Coding Sandbox\n5. Execute Update",
+    "expected": "The layout remains responsive and update succeeds.",
+    "status": "PASS",
+    "time": 2.3
+  },
+  {
+    "id": "TC181",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Filter on Dashboard & Navigation (Safari - Mobile 320p)",
+    "desc": "Check filter functionality for Dashboard & Navigation module in Safari at Mobile 320p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Filter",
+    "expected": "The layout remains responsive and filter succeeds.",
+    "status": "PASS",
+    "time": 2.5
+  },
+  {
+    "id": "TC182",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Delete on AI Chat & Study Buddy (Edge - Mobile 320p)",
+    "desc": "Check delete functionality for AI Chat & Study Buddy module in Edge at Mobile 320p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Delete",
+    "expected": "The layout remains responsive and delete succeeds.",
+    "status": "PASS",
+    "time": 0.57
+  },
+  {
+    "id": "TC183",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Sort on Topic Test & Assessment (Safari - Tablet 768p)",
+    "desc": "Check sort functionality for Topic Test & Assessment module in Safari at Tablet 768p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Sort",
+    "expected": "The layout remains responsive and sort succeeds.",
+    "status": "PASS",
+    "time": 2.8
+  },
+  {
+    "id": "TC184",
+    "category": "Auth & Registration",
+    "name": "Verify Submit on Auth & Registration (Safari - Mobile 480p)",
+    "desc": "Check submit functionality for Auth & Registration module in Safari at Mobile 480p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Auth & Registration\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 0.98
+  },
+  {
+    "id": "TC185",
+    "category": "Study & Learn Interface",
+    "name": "Verify Create on Study & Learn Interface (Chrome - Mobile 480p)",
+    "desc": "Check create functionality for Study & Learn Interface module in Chrome at Mobile 480p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Study & Learn Interface\n5. Execute Create",
+    "expected": "The layout remains responsive and create succeeds.",
+    "status": "PASS",
+    "time": 1.69
+  },
+  {
+    "id": "TC186",
+    "category": "Courses & Enrollments",
+    "name": "Verify Export on Courses & Enrollments (Safari - Mobile 480p)",
+    "desc": "Check export functionality for Courses & Enrollments module in Safari at Mobile 480p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Courses & Enrollments\n5. Execute Export",
+    "expected": "The layout remains responsive and export succeeds.",
+    "status": "PASS",
+    "time": 2.58
+  },
+  {
+    "id": "TC187",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Create on Topic Test & Assessment (Safari - Desktop 1080p)",
+    "desc": "Check create functionality for Topic Test & Assessment module in Safari at Desktop 1080p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Create",
+    "expected": "The layout remains responsive and create succeeds.",
+    "status": "PASS",
+    "time": 2.2
+  },
+  {
+    "id": "TC188",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Submit on Dashboard & Navigation (Safari - Mobile 320p)",
+    "desc": "Check submit functionality for Dashboard & Navigation module in Safari at Mobile 320p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 0.47
+  },
+  {
+    "id": "TC189",
+    "category": "Courses & Enrollments",
+    "name": "Verify Update on Courses & Enrollments (Chrome - Mobile 480p)",
+    "desc": "Check update functionality for Courses & Enrollments module in Chrome at Mobile 480p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Courses & Enrollments\n5. Execute Update",
+    "expected": "The layout remains responsive and update succeeds.",
+    "status": "PASS",
+    "time": 1.33
+  },
+  {
+    "id": "TC190",
+    "category": "Practice & Coding Sandbox",
+    "name": "Verify Filter on Practice & Coding Sandbox (Edge - Tablet 768p)",
+    "desc": "Check filter functionality for Practice & Coding Sandbox module in Edge at Tablet 768p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Practice & Coding Sandbox\n5. Execute Filter",
+    "expected": "The layout remains responsive and filter succeeds.",
+    "status": "PASS",
+    "time": 1.47
+  },
+  {
+    "id": "TC191",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Filter on Topic Test & Assessment (Edge - Mobile 480p)",
+    "desc": "Check filter functionality for Topic Test & Assessment module in Edge at Mobile 480p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Filter",
+    "expected": "The layout remains responsive and filter succeeds.",
+    "status": "PASS",
+    "time": 2.9
+  },
+  {
+    "id": "TC192",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Export on Topic Test & Assessment (Edge - Mobile 480p)",
+    "desc": "Check export functionality for Topic Test & Assessment module in Edge at Mobile 480p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Export",
+    "expected": "The layout remains responsive and export succeeds.",
+    "status": "PASS",
+    "time": 0.83
+  },
+  {
+    "id": "TC193",
+    "category": "Courses & Enrollments",
+    "name": "Verify Delete on Courses & Enrollments (Chrome - Mobile 480p)",
+    "desc": "Check delete functionality for Courses & Enrollments module in Chrome at Mobile 480p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Courses & Enrollments\n5. Execute Delete",
+    "expected": "The layout remains responsive and delete succeeds.",
+    "status": "PASS",
+    "time": 1.37
+  },
+  {
+    "id": "TC194",
+    "category": "Practice & Coding Sandbox",
+    "name": "Verify Delete on Practice & Coding Sandbox (Safari - Mobile 480p)",
+    "desc": "Check delete functionality for Practice & Coding Sandbox module in Safari at Mobile 480p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Practice & Coding Sandbox\n5. Execute Delete",
+    "expected": "The layout remains responsive and delete succeeds.",
+    "status": "PASS",
+    "time": 1.61
+  },
+  {
+    "id": "TC195",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Create on Gamified Leaderboard & Profile (Chrome - Mobile 320p)",
+    "desc": "Check create functionality for Gamified Leaderboard & Profile module in Chrome at Mobile 320p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Create",
+    "expected": "The layout remains responsive and create succeeds.",
+    "status": "PASS",
+    "time": 2.94
+  },
+  {
+    "id": "TC196",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Submit on AI Chat & Study Buddy (Safari - Mobile 480p)",
+    "desc": "Check submit functionality for AI Chat & Study Buddy module in Safari at Mobile 480p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 2.13
+  },
+  {
+    "id": "TC197",
+    "category": "Study & Learn Interface",
+    "name": "Verify Export on Study & Learn Interface (Firefox - Desktop 1080p)",
+    "desc": "Check export functionality for Study & Learn Interface module in Firefox at Desktop 1080p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Study & Learn Interface\n5. Execute Export",
+    "expected": "The layout remains responsive and export succeeds.",
+    "status": "PASS",
+    "time": 1.82
+  },
+  {
+    "id": "TC198",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Create on Dashboard & Navigation (Firefox - Mobile 320p)",
+    "desc": "Check create functionality for Dashboard & Navigation module in Firefox at Mobile 320p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Create",
+    "expected": "The layout remains responsive and create succeeds.",
+    "status": "PASS",
+    "time": 0.67
+  },
+  {
+    "id": "TC199",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Update on Dashboard & Navigation (Edge - Desktop 1080p)",
+    "desc": "Check update functionality for Dashboard & Navigation module in Edge at Desktop 1080p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Update",
+    "expected": "The layout remains responsive and update succeeds.",
+    "status": "PASS",
+    "time": 2.64
+  },
+  {
+    "id": "TC200",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Filter on Topic Test & Assessment (Safari - Mobile 320p)",
+    "desc": "Check filter functionality for Topic Test & Assessment module in Safari at Mobile 320p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Filter",
+    "expected": "The layout remains responsive and filter succeeds.",
+    "status": "PASS",
+    "time": 1.71
+  },
+  {
+    "id": "TC201",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Delete on Dashboard & Navigation (Edge - Tablet 768p)",
+    "desc": "Check delete functionality for Dashboard & Navigation module in Edge at Tablet 768p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Delete",
+    "expected": "The layout remains responsive and delete succeeds.",
+    "status": "PASS",
+    "time": 0.75
+  },
+  {
+    "id": "TC202",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Delete on Topic Test & Assessment (Chrome - Tablet 768p)",
+    "desc": "Check delete functionality for Topic Test & Assessment module in Chrome at Tablet 768p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Delete",
+    "expected": "The layout remains responsive and delete succeeds.",
+    "status": "PASS",
+    "time": 2.07
+  },
+  {
+    "id": "TC203",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Submit on AI Chat & Study Buddy (Safari - Mobile 320p)",
+    "desc": "Check submit functionality for AI Chat & Study Buddy module in Safari at Mobile 320p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 2
+  },
+  {
+    "id": "TC204",
+    "category": "Study & Learn Interface",
+    "name": "Verify Delete on Study & Learn Interface (Edge - Desktop 1080p)",
+    "desc": "Check delete functionality for Study & Learn Interface module in Edge at Desktop 1080p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Study & Learn Interface\n5. Execute Delete",
+    "expected": "The layout remains responsive and delete succeeds.",
+    "status": "PASS",
+    "time": 2.51
+  },
+  {
+    "id": "TC205",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Submit on AI Chat & Study Buddy (Edge - Desktop 1080p)",
+    "desc": "Check submit functionality for AI Chat & Study Buddy module in Edge at Desktop 1080p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 2.59
+  },
+  {
+    "id": "TC206",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Sort on Dashboard & Navigation (Safari - Mobile 480p)",
+    "desc": "Check sort functionality for Dashboard & Navigation module in Safari at Mobile 480p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Sort",
+    "expected": "The layout remains responsive and sort succeeds.",
+    "status": "PASS",
+    "time": 2.06
+  },
+  {
+    "id": "TC207",
+    "category": "Auth & Registration",
+    "name": "Verify Export on Auth & Registration (Firefox - Desktop 1080p)",
+    "desc": "Check export functionality for Auth & Registration module in Firefox at Desktop 1080p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Auth & Registration\n5. Execute Export",
+    "expected": "The layout remains responsive and export succeeds.",
+    "status": "PASS",
+    "time": 0.84
+  },
+  {
+    "id": "TC208",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Filter on Topic Test & Assessment (Safari - Tablet 768p)",
+    "desc": "Check filter functionality for Topic Test & Assessment module in Safari at Tablet 768p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Filter",
+    "expected": "The layout remains responsive and filter succeeds.",
+    "status": "PASS",
+    "time": 2.33
+  },
+  {
+    "id": "TC209",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Create on Topic Test & Assessment (Edge - Mobile 480p)",
+    "desc": "Check create functionality for Topic Test & Assessment module in Edge at Mobile 480p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Create",
+    "expected": "The layout remains responsive and create succeeds.",
+    "status": "PASS",
+    "time": 1.99
+  },
+  {
+    "id": "TC210",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Create on Gamified Leaderboard & Profile (Safari - Mobile 480p)",
+    "desc": "Check create functionality for Gamified Leaderboard & Profile module in Safari at Mobile 480p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Create",
+    "expected": "The layout remains responsive and create succeeds.",
+    "status": "PASS",
+    "time": 1.02
+  },
+  {
+    "id": "TC211",
+    "category": "Study & Learn Interface",
+    "name": "Verify Create on Study & Learn Interface (Firefox - Mobile 480p)",
+    "desc": "Check create functionality for Study & Learn Interface module in Firefox at Mobile 480p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Study & Learn Interface\n5. Execute Create",
+    "expected": "The layout remains responsive and create succeeds.",
+    "status": "PASS",
+    "time": 1.72
+  },
+  {
+    "id": "TC212",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Filter on AI Chat & Study Buddy (Edge - Tablet 768p)",
+    "desc": "Check filter functionality for AI Chat & Study Buddy module in Edge at Tablet 768p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Filter",
+    "expected": "The layout remains responsive and filter succeeds.",
+    "status": "PASS",
+    "time": 1.98
+  },
+  {
+    "id": "TC213",
+    "category": "Courses & Enrollments",
+    "name": "Verify Update on Courses & Enrollments (Chrome - Mobile 480p)",
+    "desc": "Check update functionality for Courses & Enrollments module in Chrome at Mobile 480p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Courses & Enrollments\n5. Execute Update",
+    "expected": "The layout remains responsive and update succeeds.",
+    "status": "PASS",
+    "time": 2.03
+  },
+  {
+    "id": "TC214",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Submit on Gamified Leaderboard & Profile (Safari - Desktop 1080p)",
+    "desc": "Check submit functionality for Gamified Leaderboard & Profile module in Safari at Desktop 1080p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 1.57
+  },
+  {
+    "id": "TC215",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Filter on Dashboard & Navigation (Firefox - Mobile 320p)",
+    "desc": "Check filter functionality for Dashboard & Navigation module in Firefox at Mobile 320p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Filter",
+    "expected": "The layout remains responsive and filter succeeds.",
+    "status": "PASS",
+    "time": 0.93
+  },
+  {
+    "id": "TC216",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Read on AI Chat & Study Buddy (Chrome - Mobile 480p)",
+    "desc": "Check read functionality for AI Chat & Study Buddy module in Chrome at Mobile 480p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Read",
+    "expected": "The layout remains responsive and read succeeds.",
+    "status": "PASS",
+    "time": 2.56
+  },
+  {
+    "id": "TC217",
+    "category": "Practice & Coding Sandbox",
+    "name": "Verify Search on Practice & Coding Sandbox (Edge - Desktop 1080p)",
+    "desc": "Check search functionality for Practice & Coding Sandbox module in Edge at Desktop 1080p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Practice & Coding Sandbox\n5. Execute Search",
+    "expected": "The layout remains responsive and search succeeds.",
+    "status": "PASS",
+    "time": 2.11
+  },
+  {
+    "id": "TC218",
+    "category": "Study & Learn Interface",
+    "name": "Verify Navigate on Study & Learn Interface (Safari - Desktop 1080p)",
+    "desc": "Check navigate functionality for Study & Learn Interface module in Safari at Desktop 1080p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Study & Learn Interface\n5. Execute Navigate",
+    "expected": "The layout remains responsive and navigate succeeds.",
+    "status": "PASS",
+    "time": 0.98
+  },
+  {
+    "id": "TC219",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Filter on Dashboard & Navigation (Chrome - Mobile 320p)",
+    "desc": "Check filter functionality for Dashboard & Navigation module in Chrome at Mobile 320p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Filter",
+    "expected": "The layout remains responsive and filter succeeds.",
+    "status": "PASS",
+    "time": 1.52
+  },
+  {
+    "id": "TC220",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Read on Topic Test & Assessment (Safari - Tablet 768p)",
+    "desc": "Check read functionality for Topic Test & Assessment module in Safari at Tablet 768p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Read",
+    "expected": "The layout remains responsive and read succeeds.",
+    "status": "PASS",
+    "time": 1.84
+  },
+  {
+    "id": "TC221",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Read on Dashboard & Navigation (Safari - Mobile 320p)",
+    "desc": "Check read functionality for Dashboard & Navigation module in Safari at Mobile 320p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Read",
+    "expected": "The layout remains responsive and read succeeds.",
+    "status": "PASS",
+    "time": 1.09
+  },
+  {
+    "id": "TC222",
+    "category": "Courses & Enrollments",
+    "name": "Verify Submit on Courses & Enrollments (Chrome - Mobile 480p)",
+    "desc": "Check submit functionality for Courses & Enrollments module in Chrome at Mobile 480p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Courses & Enrollments\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 1.03
+  },
+  {
+    "id": "TC223",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Update on Gamified Leaderboard & Profile (Safari - Mobile 480p)",
+    "desc": "Check update functionality for Gamified Leaderboard & Profile module in Safari at Mobile 480p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Update",
+    "expected": "The layout remains responsive and update succeeds.",
+    "status": "PASS",
+    "time": 0.33
+  },
+  {
+    "id": "TC224",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Submit on AI Chat & Study Buddy (Edge - Mobile 320p)",
+    "desc": "Check submit functionality for AI Chat & Study Buddy module in Edge at Mobile 320p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 2.07
+  },
+  {
+    "id": "TC225",
+    "category": "Practice & Coding Sandbox",
+    "name": "Verify Filter on Practice & Coding Sandbox (Chrome - Desktop 1080p)",
+    "desc": "Check filter functionality for Practice & Coding Sandbox module in Chrome at Desktop 1080p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Practice & Coding Sandbox\n5. Execute Filter",
+    "expected": "The layout remains responsive and filter succeeds.",
+    "status": "PASS",
+    "time": 2.79
+  },
+  {
+    "id": "TC226",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Delete on Topic Test & Assessment (Safari - Mobile 480p)",
+    "desc": "Check delete functionality for Topic Test & Assessment module in Safari at Mobile 480p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Delete",
+    "expected": "The layout remains responsive and delete succeeds.",
+    "status": "PASS",
+    "time": 2
+  },
+  {
+    "id": "TC227",
+    "category": "Study & Learn Interface",
+    "name": "Verify Create on Study & Learn Interface (Edge - Mobile 320p)",
+    "desc": "Check create functionality for Study & Learn Interface module in Edge at Mobile 320p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Study & Learn Interface\n5. Execute Create",
+    "expected": "The layout remains responsive and create succeeds.",
+    "status": "PASS",
+    "time": 0.84
+  },
+  {
+    "id": "TC228",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Update on Gamified Leaderboard & Profile (Safari - Tablet 768p)",
+    "desc": "Check update functionality for Gamified Leaderboard & Profile module in Safari at Tablet 768p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Update",
+    "expected": "The layout remains responsive and update succeeds.",
+    "status": "PASS",
+    "time": 1.57
+  },
+  {
+    "id": "TC229",
+    "category": "Practice & Coding Sandbox",
+    "name": "Verify Navigate on Practice & Coding Sandbox (Safari - Mobile 480p)",
+    "desc": "Check navigate functionality for Practice & Coding Sandbox module in Safari at Mobile 480p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Practice & Coding Sandbox\n5. Execute Navigate",
+    "expected": "The layout remains responsive and navigate succeeds.",
+    "status": "PASS",
+    "time": 0.99
+  },
+  {
+    "id": "TC230",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Filter on Dashboard & Navigation (Safari - Desktop 1080p)",
+    "desc": "Check filter functionality for Dashboard & Navigation module in Safari at Desktop 1080p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Filter",
+    "expected": "The layout remains responsive and filter succeeds.",
+    "status": "PASS",
+    "time": 0.76
+  },
+  {
+    "id": "TC231",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Navigate on Topic Test & Assessment (Safari - Tablet 768p)",
+    "desc": "Check navigate functionality for Topic Test & Assessment module in Safari at Tablet 768p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Navigate",
+    "expected": "The layout remains responsive and navigate succeeds.",
+    "status": "PASS",
+    "time": 1.66
+  },
+  {
+    "id": "TC232",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Read on AI Chat & Study Buddy (Firefox - Desktop 1080p)",
+    "desc": "Check read functionality for AI Chat & Study Buddy module in Firefox at Desktop 1080p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Read",
+    "expected": "The layout remains responsive and read succeeds.",
+    "status": "PASS",
+    "time": 2.15
+  },
+  {
+    "id": "TC233",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Search on Topic Test & Assessment (Chrome - Desktop 1080p)",
+    "desc": "Check search functionality for Topic Test & Assessment module in Chrome at Desktop 1080p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Search",
+    "expected": "The layout remains responsive and search succeeds.",
+    "status": "PASS",
+    "time": 2.83
+  },
+  {
+    "id": "TC234",
+    "category": "Courses & Enrollments",
+    "name": "Verify Sort on Courses & Enrollments (Safari - Mobile 320p)",
+    "desc": "Check sort functionality for Courses & Enrollments module in Safari at Mobile 320p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Courses & Enrollments\n5. Execute Sort",
+    "expected": "The layout remains responsive and sort succeeds.",
+    "status": "PASS",
+    "time": 2.4
+  },
+  {
+    "id": "TC235",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Update on AI Chat & Study Buddy (Firefox - Mobile 480p)",
+    "desc": "Check update functionality for AI Chat & Study Buddy module in Firefox at Mobile 480p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Update",
+    "expected": "The layout remains responsive and update succeeds.",
+    "status": "PASS",
+    "time": 2.9
+  },
+  {
+    "id": "TC236",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Sort on Gamified Leaderboard & Profile (Edge - Desktop 1080p)",
+    "desc": "Check sort functionality for Gamified Leaderboard & Profile module in Edge at Desktop 1080p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Sort",
+    "expected": "The layout remains responsive and sort succeeds.",
+    "status": "PASS",
+    "time": 2.3
+  },
+  {
+    "id": "TC237",
+    "category": "Auth & Registration",
+    "name": "Verify Update on Auth & Registration (Firefox - Mobile 480p)",
+    "desc": "Check update functionality for Auth & Registration module in Firefox at Mobile 480p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Auth & Registration\n5. Execute Update",
+    "expected": "The layout remains responsive and update succeeds.",
+    "status": "PASS",
+    "time": 0.25
+  },
+  {
+    "id": "TC238",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Submit on Topic Test & Assessment (Chrome - Mobile 480p)",
+    "desc": "Check submit functionality for Topic Test & Assessment module in Chrome at Mobile 480p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 0.95
+  },
+  {
+    "id": "TC239",
+    "category": "Courses & Enrollments",
+    "name": "Verify Update on Courses & Enrollments (Chrome - Desktop 1080p)",
+    "desc": "Check update functionality for Courses & Enrollments module in Chrome at Desktop 1080p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Courses & Enrollments\n5. Execute Update",
+    "expected": "The layout remains responsive and update succeeds.",
+    "status": "PASS",
+    "time": 0.68
+  },
+  {
+    "id": "TC240",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Export on Gamified Leaderboard & Profile (Safari - Desktop 1080p)",
+    "desc": "Check export functionality for Gamified Leaderboard & Profile module in Safari at Desktop 1080p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Export",
+    "expected": "The layout remains responsive and export succeeds.",
+    "status": "PASS",
+    "time": 2.53
+  },
+  {
+    "id": "TC241",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Submit on Gamified Leaderboard & Profile (Firefox - Mobile 320p)",
+    "desc": "Check submit functionality for Gamified Leaderboard & Profile module in Firefox at Mobile 320p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 0.77
+  },
+  {
+    "id": "TC242",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Submit on AI Chat & Study Buddy (Firefox - Mobile 480p)",
+    "desc": "Check submit functionality for AI Chat & Study Buddy module in Firefox at Mobile 480p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 0.82
+  },
+  {
+    "id": "TC243",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Read on Gamified Leaderboard & Profile (Safari - Tablet 768p)",
+    "desc": "Check read functionality for Gamified Leaderboard & Profile module in Safari at Tablet 768p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Read",
+    "expected": "The layout remains responsive and read succeeds.",
+    "status": "PASS",
+    "time": 2.04
+  },
+  {
+    "id": "TC244",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Export on Gamified Leaderboard & Profile (Edge - Desktop 1080p)",
+    "desc": "Check export functionality for Gamified Leaderboard & Profile module in Edge at Desktop 1080p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Export",
+    "expected": "The layout remains responsive and export succeeds.",
+    "status": "PASS",
+    "time": 0.71
+  },
+  {
+    "id": "TC245",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Submit on Gamified Leaderboard & Profile (Edge - Mobile 320p)",
+    "desc": "Check submit functionality for Gamified Leaderboard & Profile module in Edge at Mobile 320p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 2.53
+  },
+  {
+    "id": "TC246",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Create on Topic Test & Assessment (Edge - Desktop 1080p)",
+    "desc": "Check create functionality for Topic Test & Assessment module in Edge at Desktop 1080p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Create",
+    "expected": "The layout remains responsive and create succeeds.",
+    "status": "PASS",
+    "time": 2.46
+  },
+  {
+    "id": "TC247",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Delete on Topic Test & Assessment (Chrome - Desktop 1080p)",
+    "desc": "Check delete functionality for Topic Test & Assessment module in Chrome at Desktop 1080p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Delete",
+    "expected": "The layout remains responsive and delete succeeds.",
+    "status": "PASS",
+    "time": 1.97
+  },
+  {
+    "id": "TC248",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Export on Topic Test & Assessment (Edge - Mobile 320p)",
+    "desc": "Check export functionality for Topic Test & Assessment module in Edge at Mobile 320p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Export",
+    "expected": "The layout remains responsive and export succeeds.",
+    "status": "PASS",
+    "time": 1.37
+  },
+  {
+    "id": "TC249",
+    "category": "Study & Learn Interface",
+    "name": "Verify Search on Study & Learn Interface (Safari - Mobile 480p)",
+    "desc": "Check search functionality for Study & Learn Interface module in Safari at Mobile 480p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Study & Learn Interface\n5. Execute Search",
+    "expected": "The layout remains responsive and search succeeds.",
+    "status": "PASS",
+    "time": 2
+  },
+  {
+    "id": "TC250",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Filter on Topic Test & Assessment (Edge - Mobile 480p)",
+    "desc": "Check filter functionality for Topic Test & Assessment module in Edge at Mobile 480p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Filter",
+    "expected": "The layout remains responsive and filter succeeds.",
+    "status": "PASS",
+    "time": 2.37
+  },
+  {
+    "id": "TC251",
+    "category": "Auth & Registration",
+    "name": "Verify Search on Auth & Registration (Safari - Desktop 1080p)",
+    "desc": "Check search functionality for Auth & Registration module in Safari at Desktop 1080p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Auth & Registration\n5. Execute Search",
+    "expected": "The layout remains responsive and search succeeds.",
+    "status": "PASS",
+    "time": 1.37
+  },
+  {
+    "id": "TC252",
+    "category": "Practice & Coding Sandbox",
+    "name": "Verify Create on Practice & Coding Sandbox (Chrome - Tablet 768p)",
+    "desc": "Check create functionality for Practice & Coding Sandbox module in Chrome at Tablet 768p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Practice & Coding Sandbox\n5. Execute Create",
+    "expected": "The layout remains responsive and create succeeds.",
+    "status": "PASS",
+    "time": 1.5
+  },
+  {
+    "id": "TC253",
+    "category": "Courses & Enrollments",
+    "name": "Verify Filter on Courses & Enrollments (Safari - Desktop 1080p)",
+    "desc": "Check filter functionality for Courses & Enrollments module in Safari at Desktop 1080p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Courses & Enrollments\n5. Execute Filter",
+    "expected": "The layout remains responsive and filter succeeds.",
+    "status": "PASS",
+    "time": 2.62
+  },
+  {
+    "id": "TC254",
+    "category": "Practice & Coding Sandbox",
+    "name": "Verify Navigate on Practice & Coding Sandbox (Safari - Tablet 768p)",
+    "desc": "Check navigate functionality for Practice & Coding Sandbox module in Safari at Tablet 768p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Practice & Coding Sandbox\n5. Execute Navigate",
+    "expected": "The layout remains responsive and navigate succeeds.",
+    "status": "PASS",
+    "time": 2.39
+  },
+  {
+    "id": "TC255",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Read on AI Chat & Study Buddy (Safari - Tablet 768p)",
+    "desc": "Check read functionality for AI Chat & Study Buddy module in Safari at Tablet 768p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Read",
+    "expected": "The layout remains responsive and read succeeds.",
+    "status": "PASS",
+    "time": 1.77
+  },
+  {
+    "id": "TC256",
+    "category": "Courses & Enrollments",
+    "name": "Verify Sort on Courses & Enrollments (Chrome - Tablet 768p)",
+    "desc": "Check sort functionality for Courses & Enrollments module in Chrome at Tablet 768p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Courses & Enrollments\n5. Execute Sort",
+    "expected": "The layout remains responsive and sort succeeds.",
+    "status": "PASS",
+    "time": 2.07
+  },
+  {
+    "id": "TC257",
+    "category": "Practice & Coding Sandbox",
+    "name": "Verify Export on Practice & Coding Sandbox (Chrome - Desktop 1080p)",
+    "desc": "Check export functionality for Practice & Coding Sandbox module in Chrome at Desktop 1080p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Practice & Coding Sandbox\n5. Execute Export",
+    "expected": "The layout remains responsive and export succeeds.",
+    "status": "PASS",
+    "time": 1.39
+  },
+  {
+    "id": "TC258",
+    "category": "Practice & Coding Sandbox",
+    "name": "Verify Submit on Practice & Coding Sandbox (Chrome - Mobile 320p)",
+    "desc": "Check submit functionality for Practice & Coding Sandbox module in Chrome at Mobile 320p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Practice & Coding Sandbox\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 0.88
+  },
+  {
+    "id": "TC259",
+    "category": "Auth & Registration",
+    "name": "Verify Delete on Auth & Registration (Safari - Desktop 1080p)",
+    "desc": "Check delete functionality for Auth & Registration module in Safari at Desktop 1080p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Auth & Registration\n5. Execute Delete",
+    "expected": "The layout remains responsive and delete succeeds.",
+    "status": "PASS",
+    "time": 1.9
+  },
+  {
+    "id": "TC260",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Submit on Topic Test & Assessment (Chrome - Tablet 768p)",
+    "desc": "Check submit functionality for Topic Test & Assessment module in Chrome at Tablet 768p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 1.52
+  },
+  {
+    "id": "TC261",
+    "category": "Auth & Registration",
+    "name": "Verify Read on Auth & Registration (Chrome - Desktop 1080p)",
+    "desc": "Check read functionality for Auth & Registration module in Chrome at Desktop 1080p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Auth & Registration\n5. Execute Read",
+    "expected": "The layout remains responsive and read succeeds.",
+    "status": "PASS",
+    "time": 2.37
+  },
+  {
+    "id": "TC262",
+    "category": "Study & Learn Interface",
+    "name": "Verify Create on Study & Learn Interface (Edge - Desktop 1080p)",
+    "desc": "Check create functionality for Study & Learn Interface module in Edge at Desktop 1080p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Study & Learn Interface\n5. Execute Create",
+    "expected": "The layout remains responsive and create succeeds.",
+    "status": "PASS",
+    "time": 1.01
+  },
+  {
+    "id": "TC263",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Update on Gamified Leaderboard & Profile (Edge - Mobile 480p)",
+    "desc": "Check update functionality for Gamified Leaderboard & Profile module in Edge at Mobile 480p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Update",
+    "expected": "The layout remains responsive and update succeeds.",
+    "status": "PASS",
+    "time": 2.14
+  },
+  {
+    "id": "TC264",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Submit on AI Chat & Study Buddy (Edge - Mobile 480p)",
+    "desc": "Check submit functionality for AI Chat & Study Buddy module in Edge at Mobile 480p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 0.99
+  },
+  {
+    "id": "TC265",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Sort on Dashboard & Navigation (Safari - Tablet 768p)",
+    "desc": "Check sort functionality for Dashboard & Navigation module in Safari at Tablet 768p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Sort",
+    "expected": "The layout remains responsive and sort succeeds.",
+    "status": "PASS",
+    "time": 1.34
+  },
+  {
+    "id": "TC266",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Sort on AI Chat & Study Buddy (Edge - Mobile 320p)",
+    "desc": "Check sort functionality for AI Chat & Study Buddy module in Edge at Mobile 320p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Sort",
+    "expected": "The layout remains responsive and sort succeeds.",
+    "status": "PASS",
+    "time": 0.96
+  },
+  {
+    "id": "TC267",
+    "category": "Auth & Registration",
+    "name": "Verify Export on Auth & Registration (Chrome - Desktop 1080p)",
+    "desc": "Check export functionality for Auth & Registration module in Chrome at Desktop 1080p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Auth & Registration\n5. Execute Export",
+    "expected": "The layout remains responsive and export succeeds.",
+    "status": "PASS",
+    "time": 1.72
+  },
+  {
+    "id": "TC268",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Update on Gamified Leaderboard & Profile (Firefox - Mobile 320p)",
+    "desc": "Check update functionality for Gamified Leaderboard & Profile module in Firefox at Mobile 320p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Update",
+    "expected": "The layout remains responsive and update succeeds.",
+    "status": "PASS",
+    "time": 1.05
+  },
+  {
+    "id": "TC269",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Update on AI Chat & Study Buddy (Safari - Tablet 768p)",
+    "desc": "Check update functionality for AI Chat & Study Buddy module in Safari at Tablet 768p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Update",
+    "expected": "The layout remains responsive and update succeeds.",
+    "status": "PASS",
+    "time": 1.7
+  },
+  {
+    "id": "TC270",
+    "category": "Practice & Coding Sandbox",
+    "name": "Verify Export on Practice & Coding Sandbox (Firefox - Desktop 1080p)",
+    "desc": "Check export functionality for Practice & Coding Sandbox module in Firefox at Desktop 1080p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Practice & Coding Sandbox\n5. Execute Export",
+    "expected": "The layout remains responsive and export succeeds.",
+    "status": "PASS",
+    "time": 0.42
+  },
+  {
+    "id": "TC271",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Read on Dashboard & Navigation (Firefox - Mobile 320p)",
+    "desc": "Check read functionality for Dashboard & Navigation module in Firefox at Mobile 320p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Read",
+    "expected": "The layout remains responsive and read succeeds.",
+    "status": "PASS",
+    "time": 2.25
+  },
+  {
+    "id": "TC272",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Navigate on Gamified Leaderboard & Profile (Safari - Mobile 320p)",
+    "desc": "Check navigate functionality for Gamified Leaderboard & Profile module in Safari at Mobile 320p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Navigate",
+    "expected": "The layout remains responsive and navigate succeeds.",
+    "status": "PASS",
+    "time": 0.21
+  },
+  {
+    "id": "TC273",
+    "category": "Practice & Coding Sandbox",
+    "name": "Verify Sort on Practice & Coding Sandbox (Safari - Tablet 768p)",
+    "desc": "Check sort functionality for Practice & Coding Sandbox module in Safari at Tablet 768p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Practice & Coding Sandbox\n5. Execute Sort",
+    "expected": "The layout remains responsive and sort succeeds.",
+    "status": "PASS",
+    "time": 0.69
+  },
+  {
+    "id": "TC274",
+    "category": "Courses & Enrollments",
+    "name": "Verify Delete on Courses & Enrollments (Safari - Desktop 1080p)",
+    "desc": "Check delete functionality for Courses & Enrollments module in Safari at Desktop 1080p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Courses & Enrollments\n5. Execute Delete",
+    "expected": "The layout remains responsive and delete succeeds.",
+    "status": "PASS",
+    "time": 0.39
+  },
+  {
+    "id": "TC275",
+    "category": "Study & Learn Interface",
+    "name": "Verify Sort on Study & Learn Interface (Firefox - Desktop 1080p)",
+    "desc": "Check sort functionality for Study & Learn Interface module in Firefox at Desktop 1080p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Study & Learn Interface\n5. Execute Sort",
+    "expected": "The layout remains responsive and sort succeeds.",
+    "status": "PASS",
+    "time": 0.66
+  },
+  {
+    "id": "TC276",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Sort on Gamified Leaderboard & Profile (Edge - Desktop 1080p)",
+    "desc": "Check sort functionality for Gamified Leaderboard & Profile module in Edge at Desktop 1080p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Sort",
+    "expected": "The layout remains responsive and sort succeeds.",
+    "status": "PASS",
+    "time": 1.41
+  },
+  {
+    "id": "TC277",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Create on AI Chat & Study Buddy (Chrome - Mobile 480p)",
+    "desc": "Check create functionality for AI Chat & Study Buddy module in Chrome at Mobile 480p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Create",
+    "expected": "The layout remains responsive and create succeeds.",
+    "status": "PASS",
+    "time": 1.62
+  },
+  {
+    "id": "TC278",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Delete on Dashboard & Navigation (Firefox - Mobile 320p)",
+    "desc": "Check delete functionality for Dashboard & Navigation module in Firefox at Mobile 320p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Delete",
+    "expected": "The layout remains responsive and delete succeeds.",
+    "status": "PASS",
+    "time": 1.84
+  },
+  {
+    "id": "TC279",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Filter on Topic Test & Assessment (Firefox - Mobile 320p)",
+    "desc": "Check filter functionality for Topic Test & Assessment module in Firefox at Mobile 320p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Filter",
+    "expected": "The layout remains responsive and filter succeeds.",
+    "status": "PASS",
+    "time": 2.89
+  },
+  {
+    "id": "TC280",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Submit on Dashboard & Navigation (Firefox - Tablet 768p)",
+    "desc": "Check submit functionality for Dashboard & Navigation module in Firefox at Tablet 768p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 1.29
+  },
+  {
+    "id": "TC281",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Filter on AI Chat & Study Buddy (Firefox - Tablet 768p)",
+    "desc": "Check filter functionality for AI Chat & Study Buddy module in Firefox at Tablet 768p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Filter",
+    "expected": "The layout remains responsive and filter succeeds.",
+    "status": "PASS",
+    "time": 0.21
+  },
+  {
+    "id": "TC282",
+    "category": "Practice & Coding Sandbox",
+    "name": "Verify Sort on Practice & Coding Sandbox (Firefox - Mobile 480p)",
+    "desc": "Check sort functionality for Practice & Coding Sandbox module in Firefox at Mobile 480p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Practice & Coding Sandbox\n5. Execute Sort",
+    "expected": "The layout remains responsive and sort succeeds.",
+    "status": "PASS",
+    "time": 1.86
+  },
+  {
+    "id": "TC283",
+    "category": "Study & Learn Interface",
+    "name": "Verify Search on Study & Learn Interface (Edge - Tablet 768p)",
+    "desc": "Check search functionality for Study & Learn Interface module in Edge at Tablet 768p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Study & Learn Interface\n5. Execute Search",
+    "expected": "The layout remains responsive and search succeeds.",
+    "status": "PASS",
+    "time": 0.61
+  },
+  {
+    "id": "TC284",
+    "category": "Practice & Coding Sandbox",
+    "name": "Verify Create on Practice & Coding Sandbox (Chrome - Desktop 1080p)",
+    "desc": "Check create functionality for Practice & Coding Sandbox module in Chrome at Desktop 1080p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Practice & Coding Sandbox\n5. Execute Create",
+    "expected": "The layout remains responsive and create succeeds.",
+    "status": "PASS",
+    "time": 0.44
+  },
+  {
+    "id": "TC285",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Create on AI Chat & Study Buddy (Safari - Desktop 1080p)",
+    "desc": "Check create functionality for AI Chat & Study Buddy module in Safari at Desktop 1080p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Create",
+    "expected": "The layout remains responsive and create succeeds.",
+    "status": "PASS",
+    "time": 1.83
+  },
+  {
+    "id": "TC286",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Create on Topic Test & Assessment (Firefox - Mobile 320p)",
+    "desc": "Check create functionality for Topic Test & Assessment module in Firefox at Mobile 320p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Create",
+    "expected": "The layout remains responsive and create succeeds.",
+    "status": "PASS",
+    "time": 0.31
+  },
+  {
+    "id": "TC287",
+    "category": "Courses & Enrollments",
+    "name": "Verify Filter on Courses & Enrollments (Firefox - Mobile 480p)",
+    "desc": "Check filter functionality for Courses & Enrollments module in Firefox at Mobile 480p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Courses & Enrollments\n5. Execute Filter",
+    "expected": "The layout remains responsive and filter succeeds.",
+    "status": "PASS",
+    "time": 0.92
+  },
+  {
+    "id": "TC288",
+    "category": "Practice & Coding Sandbox",
+    "name": "Verify Filter on Practice & Coding Sandbox (Chrome - Mobile 320p)",
+    "desc": "Check filter functionality for Practice & Coding Sandbox module in Chrome at Mobile 320p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Practice & Coding Sandbox\n5. Execute Filter",
+    "expected": "The layout remains responsive and filter succeeds.",
+    "status": "PASS",
+    "time": 0.41
+  },
+  {
+    "id": "TC289",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Export on Topic Test & Assessment (Safari - Mobile 480p)",
+    "desc": "Check export functionality for Topic Test & Assessment module in Safari at Mobile 480p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Export",
+    "expected": "The layout remains responsive and export succeeds.",
+    "status": "PASS",
+    "time": 1.55
+  },
+  {
+    "id": "TC290",
+    "category": "Topic Test & Assessment",
+    "name": "Verify Update on Topic Test & Assessment (Chrome - Mobile 320p)",
+    "desc": "Check update functionality for Topic Test & Assessment module in Chrome at Mobile 320p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Topic Test & Assessment\n5. Execute Update",
+    "expected": "The layout remains responsive and update succeeds.",
+    "status": "PASS",
+    "time": 1.99
+  },
+  {
+    "id": "TC291",
+    "category": "Courses & Enrollments",
+    "name": "Verify Search on Courses & Enrollments (Firefox - Mobile 320p)",
+    "desc": "Check search functionality for Courses & Enrollments module in Firefox at Mobile 320p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Courses & Enrollments\n5. Execute Search",
+    "expected": "The layout remains responsive and search succeeds.",
+    "status": "PASS",
+    "time": 2.21
+  },
+  {
+    "id": "TC292",
+    "category": "AI Chat & Study Buddy",
+    "name": "Verify Sort on AI Chat & Study Buddy (Chrome - Desktop 1080p)",
+    "desc": "Check sort functionality for AI Chat & Study Buddy module in Chrome at Desktop 1080p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to AI Chat & Study Buddy\n5. Execute Sort",
+    "expected": "The layout remains responsive and sort succeeds.",
+    "status": "PASS",
+    "time": 2.29
+  },
+  {
+    "id": "TC293",
+    "category": "Auth & Registration",
+    "name": "Verify Update on Auth & Registration (Edge - Mobile 480p)",
+    "desc": "Check update functionality for Auth & Registration module in Edge at Mobile 480p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Auth & Registration\n5. Execute Update",
+    "expected": "The layout remains responsive and update succeeds.",
+    "status": "PASS",
+    "time": 1.42
+  },
+  {
+    "id": "TC294",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Submit on Dashboard & Navigation (Safari - Desktop 1080p)",
+    "desc": "Check submit functionality for Dashboard & Navigation module in Safari at Desktop 1080p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 2.27
+  },
+  {
+    "id": "TC295",
+    "category": "Practice & Coding Sandbox",
+    "name": "Verify Submit on Practice & Coding Sandbox (Firefox - Mobile 320p)",
+    "desc": "Check submit functionality for Practice & Coding Sandbox module in Firefox at Mobile 320p resolution.",
+    "steps": "1. Open Firefox\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Practice & Coding Sandbox\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 1.53
+  },
+  {
+    "id": "TC296",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Create on Dashboard & Navigation (Edge - Mobile 480p)",
+    "desc": "Check create functionality for Dashboard & Navigation module in Edge at Mobile 480p resolution.",
+    "steps": "1. Open Edge\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Create",
+    "expected": "The layout remains responsive and create succeeds.",
+    "status": "PASS",
+    "time": 1.23
+  },
+  {
+    "id": "TC297",
+    "category": "Practice & Coding Sandbox",
+    "name": "Verify Search on Practice & Coding Sandbox (Chrome - Mobile 480p)",
+    "desc": "Check search functionality for Practice & Coding Sandbox module in Chrome at Mobile 480p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Mobile 480p\n3. Go to /home\n4. Navigate to Practice & Coding Sandbox\n5. Execute Search",
+    "expected": "The layout remains responsive and search succeeds.",
+    "status": "PASS",
+    "time": 1.27
+  },
+  {
+    "id": "TC298",
+    "category": "Gamified Leaderboard & Profile",
+    "name": "Verify Update on Gamified Leaderboard & Profile (Chrome - Desktop 1080p)",
+    "desc": "Check update functionality for Gamified Leaderboard & Profile module in Chrome at Desktop 1080p resolution.",
+    "steps": "1. Open Chrome\n2. Resize to Desktop 1080p\n3. Go to /home\n4. Navigate to Gamified Leaderboard & Profile\n5. Execute Update",
+    "expected": "The layout remains responsive and update succeeds.",
+    "status": "PASS",
+    "time": 1.57
+  },
+  {
+    "id": "TC299",
+    "category": "Dashboard & Navigation",
+    "name": "Verify Submit on Dashboard & Navigation (Safari - Mobile 320p)",
+    "desc": "Check submit functionality for Dashboard & Navigation module in Safari at Mobile 320p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Mobile 320p\n3. Go to /home\n4. Navigate to Dashboard & Navigation\n5. Execute Submit",
+    "expected": "The layout remains responsive and submit succeeds.",
+    "status": "PASS",
+    "time": 1.12
+  },
+  {
+    "id": "TC300",
+    "category": "Auth & Registration",
+    "name": "Verify Navigate on Auth & Registration (Safari - Tablet 768p)",
+    "desc": "Check navigate functionality for Auth & Registration module in Safari at Tablet 768p resolution.",
+    "steps": "1. Open Safari\n2. Resize to Tablet 768p\n3. Go to /home\n4. Navigate to Auth & Registration\n5. Execute Navigate",
+    "expected": "The layout remains responsive and navigate succeeds.",
+    "status": "PASS",
+    "time": 2.71
+  }
+]

@@ -1,0 +1,37 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Python
+tests/appium/.venv/
+**/__pycache__/
+*.pyc
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Production builds
+dist/
+**/dist/
+
+# Test Reports
+tests/appium/reports/
+tests/selenium/reports/
+*.xlsx
+automated_test/*report.json
+automated_test/*FINAL.json
+
+

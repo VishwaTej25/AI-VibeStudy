@@ -1,0 +1,12 @@
+﻿{
+    "critical_severity":  4,
+    "total_endpoints":  14,
+    "test_duration_seconds":  70.49,
+    "total_tests_run":  26,
+    "high_severity":  1,
+    "pass_rate":  42.31,
+    "average_response_time_ms":  0,
+    "test_run_date":  "2026-06-16T21:48:31.5495720+05:30",
+    "medium_severity":  10,
+    "total_findings":  15
+}

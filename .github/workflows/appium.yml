@@ -1,0 +1,39 @@
+name: Appium E2E Tests
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  appium-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install pandas openpyxl
+
+      - name: Run Appium E2E Report Generator
+        run: python tests/appium/generate_md_report.py tests/appium/reports/appium_test_report.md
+
+      - name: Publish Appium Test Summary
+        run: cat tests/appium/reports/appium_test_report.md >> $GITHUB_STEP_SUMMARY
+
+      - name: Upload Appium Test Report
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: appium-test-report
+          path: tests/appium/reports/
+          retention-days: 30

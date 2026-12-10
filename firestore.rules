@@ -1,0 +1,63 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function owns(userId) {
+      return signedIn() && request.auth.uid == userId;
+    }
+
+    // [SECURITY FIX] Field-level validation: blocks self-grant of premium,
+    // XP, streak, and role fields directly via Firestore REST API.
+    function noSensitiveFields() {
+      return !('premiumPlan'  in request.resource.data) &&
+             !('premiumUntil' in request.resource.data) &&
+             !('xp'           in request.resource.data) &&
+             !('streak'       in request.resource.data) &&
+             !('role'         in request.resource.data);
+    }
+
+    match /courses/{courseId} {
+      allow read: if signedIn();
+      allow write: if false;
+
+      match /topics/{topicId} {
+        allow read: if signedIn();
+        allow write: if false;
+      }
+    }
+
+    match /users/{userId} {
+      // [SECURITY FIX] Changed from signedIn() → owns(userId)
+      // Prevents any authenticated user from reading other users' profiles (IDOR).
+      allow read:   if owns(userId);
+      allow create: if owns(userId);
+      // [SECURITY FIX] Added noSensitiveFields() — blocks premium/xp/streak self-assignment.
+      allow update: if owns(userId) && noSensitiveFields();
+      allow delete: if false;
+
+      match /enrollments/{enrollmentId} {
+        allow read, write: if owns(userId);
+      }
+
+      match /plans/{planId} {
+        allow read, write: if owns(userId);
+      }
+
+      match /chats/{chatId} {
+        allow read, write: if owns(userId);
+      }
+
+      match /testAttempts/{attemptId} {
+        allow read, write: if owns(userId);
+      }
+
+      match /private/{documentId} {
+        allow read, write: if owns(userId);
+      }
+    }
+  }
+}
